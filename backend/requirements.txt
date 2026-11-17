@@ -1,0 +1,11 @@
+flask
+flask-cors
+flask-sqlalchemy
+flask-login
+flask-babel
+flask-admin
+flask-wtf
+flask-mail
+flask-migrate
+python-dotenv
+stripe
