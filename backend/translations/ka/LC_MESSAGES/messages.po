@@ -1,0 +1,82 @@
+# Georgian translations for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-21 22:58+0400\n"
+"PO-Revision-Date: 2026-11-21 21:09+0400\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ka\n"
+"Language-Team: ka <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#, python-format
+msgid "72% complete"
+msgstr "72% შესრულებული"
+
+msgid "Build Your Future."
+msgstr "აიშენე მომავალი"
+
+msgid "Crypto Education, Made Simple"
+msgstr "კრიპტო განათლება, შექმნილი ადვილად"
+
+msgid "Day streak"
+msgstr "სთრექტი"
+
+msgid "Discover cryptocurrency, blockchain, and Web3 through simple, accessible education designed for curious minds."
+msgstr "აღმოაჩინეთ კრიპტოვალუტა, ბლოკჩეინი და Web3 მარტივი, ხელმისაწვდომი საგანმანათლებლო მასალების მეშვეობით, რომლებიც ცნობისმოყვარე გონებისთვისაა შექმნილი."
+
+#, fuzzy
+msgid "Explore courses"
+msgstr "კურსები"
+
+msgid "Help and disclaimers"
+msgstr "დახმარება და პასუხისმგებლობის შეზღუდვა"
+
+msgid "Keep it going!"
+msgstr "ეგრე გააგრძელე!"
+
+msgid "Start learning"
+msgstr "დაიწყე სწავლა"
+
+msgid "Understand Crypto."
+msgstr "ისწავლე კრიპტო"
+
+msgid "Your progress"
+msgstr "შენი პროგრესი"
+
+msgid "active learners worldwide"
+msgstr "აქტიული მონაწილეები სამყაროს გარშემო"
+
+msgid "courses"
+msgstr "კურსები"
+
+msgid "english"
+msgstr "ინგლისური"
+
+msgid "georgian"
+msgstr "ქართული"
+
+msgid "insights"
+msgstr "სტატიები"
+
+msgid "login"
+msgstr "შესვლა"
+
+msgid "logout"
+msgstr "გასვლა"
+
+msgid "pricing"
+msgstr "ფასები"
+
+msgid "signup"
+msgstr "რეგისტრაცია"
+

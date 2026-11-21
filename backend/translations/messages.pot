@@ -1,0 +1,63 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+
+msgid "72% complete"
+msgstr ""
+
+msgid "Build Your Future."
+msgstr ""
+
+msgid "Crypto Education, Made Simple"
+msgstr ""
+
+msgid "Day streak"
+msgstr ""
+
+msgid "Discover cryptocurrency, blockchain, and Web3 through simple, accessible education designed for curious minds."
+msgstr ""
+
+msgid "Explore courses"
+msgstr ""
+
+msgid "Help and disclaimers"
+msgstr ""
+
+msgid "Keep it going!"
+msgstr ""
+
+msgid "Start learning"
+msgstr ""
+
+msgid "Understand Crypto."
+msgstr ""
+
+msgid "Your progress"
+msgstr ""
+
+msgid "active learners worldwide"
+msgstr ""
+
+msgid "courses"
+msgstr ""
+
+msgid "english"
+msgstr ""
+
+msgid "georgian"
+msgstr ""
+
+msgid "insights"
+msgstr ""
+
+msgid "login"
+msgstr ""
+
+msgid "logout"
+msgstr ""
+
+msgid "pricing"
+msgstr ""
+
+msgid "signup"
+msgstr ""

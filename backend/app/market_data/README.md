@@ -1,0 +1,1 @@
+market_data/ module handles external or real-time financial and cryptocurrency market information.

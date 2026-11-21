@@ -1,1 +1,130 @@
+
+# ==============================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Secret keys, credentials, certificates
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+secret/
+
+# ==============================
+# PYTHON
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python virtual environments
 venv/
+.venv/
+env/
+ENV/
+venv.bak/
+venv.tmp/
+
+# Python packaging
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ==============================
+# FLASK
+# ==============================
+instance/
+
+# ==============================
+# DATABASES
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+
+# Database backups
+*.db-journal
+*.sqlite-journal
+*.bak
+*.backup
+
+# ==============================
+# LOGS
+# ==============================
+*.log
+logs/
+log/
+
+# ==============================
+# TESTING / COVERAGE
+# ==============================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+pytest.xml
+
+# ==============================
+# TYPE CHECKERS / LINTERS
+# ==============================
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ruff_cache/
+.pytype/
+.pylint.d/
+
+# ==============================
+# JUPYTER
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# EDITORS / IDEs
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==============================
+# TEMPORARY FILES
+# ==============================
+tmp/
+temp/
+.cache/
+.cache/
+*.tmp
+*.temp
+
+# ==============================
+# UPLOADS / USER FILES
+# ==============================
+uploads/
+user_uploads/
+
+# ==============================
+# CELERY / TASK QUEUES
+# ==============================
+celerybeat-schedule
+celerybeat.pid
+
+# ==============================
+# LOCAL DEVELOPMENT
+# ==============================
+.python-version.local
+development.db
+test.db

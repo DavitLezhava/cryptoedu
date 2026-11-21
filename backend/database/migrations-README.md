@@ -1,0 +1,1 @@
+migrations folder to manage and track changes to database structure over time without manually rebuilding the database every time application changes.

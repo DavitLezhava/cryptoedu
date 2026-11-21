@@ -1,81 +1,62 @@
-from flask import Flask, jsonify, request
+from flask import Flask, request, session
 from flask_cors import CORS
 from flask_sqlalchemy import SQLAlchemy
-from flask_babel import Babel
 from flask_login import LoginManager
-from flask_wtf import CSRFProtect # security that protects app from CSRF attacks
-from flask_mail import Mail
+from flask_wtf import CSRFProtect
 from flask_migrate import Migrate
+from flask_babel import Babel
 from dotenv import load_dotenv
-from flask_admin import Admin
-import os
-import stripe
+
+from app.config.config import Config
 
 load_dotenv()
 
+migrate = Migrate()
 csrf = CSRFProtect()
 db = SQLAlchemy()
-babel = Babel()
 login_manager = LoginManager()
-mail = Mail()
-admin = Admin(name='')
+babel = Babel()
+
+def get_locale() -> str:
+    supported = {"en", "ka"}
+
+    lang = (request.args.get("lang") or "").lower()
+    if lang in supported:
+        session["lang"] = lang
+        return lang
+
+    header_lang = (request.headers.get("X-Lang") or "").lower()
+    if header_lang in supported:
+        return header_lang
+
+    session_lang = (session.get("lang") or "").lower()
+    if session_lang in supported:
+        return session_lang
+
+    return request.accept_languages.best_match(["en", "ka"]) or "en"
 
 def create_app():
     app = Flask(__name__)
-
-    CORS(app)  # Allows requests from http://localhost:3000
-
-    csrf.init_app(app)
-
-    login_manager.init_app(app)
-
     app.config.from_object(Config)
 
-    mail.init_app(app)
+    CORS(app, origins=["http://localhost:3000"], supports_credentials=True)
 
-    admin.init_app(app)
-
+    csrf.init_app(app)
+    login_manager.init_app(app)
     db.init_app(app)
-    
-     
-     
+    migrate.init_app(app, db)
+    babel.init_app(app, locale_selector=get_locale)
+
+    from app.models.user_model import User
+
+    @login_manager.user_loader
+    def load_user(user_id):
+        return User.query.get(int(user_id))
+
+    from .api import api_bp
+    from .api.auth import auth_bp
+    csrf.exempt(api_bp)
+    csrf.exempt(auth_bp)
+    app.register_blueprint(api_bp, url_prefix="/api")
+
     return app
-
-
-COURSES = [
-    {
-        "id": 1,
-        "title": "Python & Flask Fundamentals",
-        "category": "Backend",
-        "level": "Beginner",
-        "description": "Learn how to build REST APIs and web servers with Python.",
-        "lessons": [
-            {"id": 101, "title": "Setting up your environment", "content": "Install Python and create a virtual environment using venv."},
-            {"id": 102, "title": "Creating your first route", "content": "Use @app.route('/api/hello') to return JSON responses."}
-        ]
-    },
-    {
-        "id": 2,
-        "title": "Modern UI with React & Tailwind",
-        "category": "Frontend",
-        "level": "Intermediate",
-        "description": "Build responsive, component-driven interfaces quickly.",
-        "lessons": [
-            {"id": 201, "title": "Utility-first styling", "content": "Combine classes like flex, p-6, and bg-blue-600 directly in JSX."},
-            {"id": 202, "title": "Fetching API data", "content": "Use fetch() inside React components or Next.js Server Components."}
-        ]
-    }
-]
-
-COMPLETED_LESSONS = set()
-
-@app.route("/api/courses", methods=["GET"])
-def get_courses():
-    return jsonify(COURSES)
-
-@app.route("/api/courses/<int:course_id>", methods=["GET"])
-def get_course(course_id):
-    course = next((c for c in COURSES if c["id"] == course_id), None)
-    if not course:
-        return jsonify({"error": "Course not found"}), 404
-    return jsonify({**course, "completed_lessons": list(COMPLETED_LESSONS)})

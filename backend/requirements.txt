@@ -7,5 +7,6 @@ flask-admin
 flask-wtf
 flask-mail
 flask-migrate
+flask-security
 python-dotenv
 stripe
