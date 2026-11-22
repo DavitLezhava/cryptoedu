@@ -2,62 +2,1046 @@ msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 
+msgid "/ month"
+msgstr ""
+
+msgid "1 course"
+msgstr ""
+
+msgid "5 min read"
+msgstr ""
+
+msgid "6 min read"
+msgstr ""
+
+msgid "7 min read"
+msgstr ""
+
 msgid "72% complete"
+msgstr ""
+
+msgid "8 min read"
+msgstr ""
+
+msgid "A Beginner’s Guide to the Next Era of Digital Money"
+msgstr ""
+
+msgid "A beginner-friendly look at scarcity, issuance, and the 21 million limit."
+msgstr ""
+
+msgid "A calm, educational framework for interpreting volatility and market cycles."
+msgstr ""
+
+msgid "A future shaped by informed participation."
+msgstr ""
+
+msgid "ABOUT CRYPTOLEARN"
+msgstr ""
+
+msgid "ACTIVE SUBSCRIPTION"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Account help"
+msgstr ""
+
+msgid "Account settings"
+msgstr ""
+
+msgid "Account settings sections"
+msgstr ""
+
+msgid "Accounts, transactions, and the Ethereum Virtual Machine"
+msgstr ""
+
+msgid "Add an extra layer of account security"
+msgstr ""
+
+msgid "Advanced courses"
+msgstr ""
+
+msgid "Advanced lessons"
+msgstr ""
+
+msgid "Age"
+msgstr ""
+
+msgid "Age must be between 13 and 120."
+msgstr ""
+
+msgid "All courses"
+msgstr ""
+
+msgid "All educational courses"
+msgstr ""
+
+msgid "Already have an account?"
+msgstr ""
+
+msgid "Amber Ember"
+msgstr ""
+
+msgid "Answers, without the wait"
+msgstr ""
+
+msgid "Approaching crypto with curiosity and clear risk awareness starts with mastering the basics before exploring specialized applications."
+msgstr ""
+
+msgid "Are free courses really free?"
+msgstr ""
+
+msgid "Ask questions and grow with a global community of learners."
+msgstr ""
+
+msgid "At least 8 characters"
+msgstr ""
+
+msgid "Available courses"
+msgstr ""
+
+msgid "Average completion"
+msgstr ""
+
+msgid "Average progress"
+msgstr ""
+
+msgid "Back to home"
+msgstr ""
+
+msgid "Balanced & responsible"
+msgstr ""
+
+msgid "Basic learning materials"
+msgstr ""
+
+msgid "Begin with clear, expert-led lessons built for every level."
+msgstr ""
+
+msgid "Billing, plan changes, cancellations, and receipts."
+msgstr ""
+
+msgid "Bitcoin"
+msgstr ""
+
+msgid "Bitcoin Basics"
+msgstr ""
+
+msgid "Blockchain Fundamentals"
+msgstr ""
+
+msgid "Blocks, cryptographic hashes, and immutability"
+msgstr ""
+
+msgid "Bookmark useful stories in News to build your personal reading list."
+msgstr ""
+
+msgid "Bookmarked articles"
+msgstr ""
+
+msgid "Browse all courses"
 msgstr ""
 
 msgid "Build Your Future."
 msgstr ""
 
+msgid "Build lasting knowledge through clear, practical lessons. No prior experience required."
+msgstr ""
+
+msgid "Build momentum with clear milestones and course completion."
+msgstr ""
+
+msgid "Build strong foundations at your own pace."
+msgstr ""
+
+msgid "Build your foundation with free courses and community access."
+msgstr ""
+
+msgid "By comparing liquidity pools to community-funded currency exchange booths, newcomers can grasp how automated market makers operate without complex math."
+msgstr ""
+
+msgid "CONTINUE LEARNING"
+msgstr ""
+
+msgid "CRYPTOLEARN SUPPORT"
+msgstr ""
+
+msgid "Can I cancel my subscription anytime?"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Change password"
+msgstr ""
+
+msgid "Change photo"
+msgstr ""
+
+msgid "Choose Premium"
+msgstr ""
+
+msgid "Choose Pro"
+msgstr ""
+
+msgid "Choose Your Learning Plan"
+msgstr ""
+
+msgid "Choose badge style"
+msgstr ""
+
+msgid "Choose the plan that fits you"
+msgstr ""
+
+msgid "Choose your learning language"
+msgstr ""
+
+msgid "Clarity in a fast-moving world"
+msgstr ""
+
+msgid "Clear explanations start with what you know."
+msgstr ""
+
+msgid "Clear, balanced updates without the hype."
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Communities, governance, and real-world use cases"
+msgstr ""
+
+msgid "Community access"
+msgstr ""
+
+msgid "Compare all features"
+msgstr ""
+
+msgid "Confirm new password"
+msgstr ""
+
+msgid "Connect with curious learners, industry experts, and builders from around the world."
+msgstr ""
+
+msgid "Consensus concepts and public vs. permissioned networks"
+msgstr ""
+
+msgid "Consensus mechanisms such as Proof of Work and Proof of Stake align economic incentives so honest participation keeps the shared ledger secure."
+msgstr ""
+
+msgid "Contact support"
+msgstr ""
+
+msgid "Continue"
+msgstr ""
+
+msgid "Could not sign up."
+msgstr ""
+
+msgid "Countries"
+msgstr ""
+
+msgid "Course reminders and weekly progress"
+msgstr ""
+
+msgid "Courses"
+msgstr ""
+
+msgid "Courses started"
+msgstr ""
+
+msgid "Create free account"
+msgstr ""
+
+msgid "Create one free"
+msgstr ""
+
+msgid "Create your account"
+msgstr ""
+
+msgid "Creating account..."
+msgstr ""
+
 msgid "Crypto Education, Made Simple"
+msgstr ""
+
+msgid "Crypto News & Insights"
+msgstr ""
+
+msgid "Crypto Wallets & Security"
+msgstr ""
+
+msgid "Crypto markets operate 24/7 globally and can experience sharp price swings driven by liquidity, macro news, and sentiment."
+msgstr ""
+
+msgid "Crypto news"
+msgstr ""
+
+msgid "Crypto news & community"
+msgstr ""
+
+msgid "CryptoLearn was created around a simple belief: everyone deserves the opportunity to understand the technologies transforming money, ownership, and the internet."
+msgstr ""
+
+msgid "Current password"
+msgstr ""
+
+msgid "Current plan"
+msgstr ""
+
+msgid "Dark mode"
 msgstr ""
 
 msgid "Day streak"
 msgstr ""
 
+msgid "DeFi"
+msgstr ""
+
+msgid "DeFi Without the Jargon: A Practical Guide"
+msgstr ""
+
+msgid "Decentralized Finance (DeFi) recreates core financial primitives—such as lending, borrowing, and asset exchange—using transparent smart contracts instead of traditional intermediaries."
+msgstr ""
+
+msgid "Digital money is built on open, verifiable networks that allow people to transfer value across borders without relying on a single central intermediary."
+msgstr ""
+
 msgid "Discover cryptocurrency, blockchain, and Web3 through simple, accessible education designed for curious minds."
+msgstr ""
+
+msgid "Discover smart contracts, gas, validators, and the Ethereum ecosystem."
+msgstr ""
+
+msgid "Distributed nodes and peer-to-peer verification"
+msgstr ""
+
+msgid "Does CryptoLearn provide financial advice?"
+msgstr ""
+
+msgid "Downloadable resources"
+msgstr ""
+
+msgid "Education"
+msgstr ""
+
+msgid "Education first, without hype or financial advice."
+msgstr ""
+
+msgid "Educational webinars"
+msgstr ""
+
+msgid "Eight languages and an inclusive community."
+msgstr ""
+
+msgid "Email address"
+msgstr ""
+
+msgid "Empowering Everyone Through Crypto"
+msgstr ""
+
+msgid "English"
+msgstr ""
+
+msgid "Enroll in a course and your completion progress will appear here."
+msgstr ""
+
+msgid "Enrolled courses"
+msgstr ""
+
+msgid "Ethereum"
+msgstr ""
+
+msgid "Ethereum Fundamentals"
+msgstr ""
+
+msgid "Ethereum extends blockchain technology beyond simple peer-to-peer transfers by enabling programmable smart contracts that execute automatically when conditions are met."
+msgstr ""
+
+msgid "Ethereum: The Global Settlement Layer Explained"
+msgstr ""
+
+msgid "Everyday operational security habits for learners"
+msgstr ""
+
+msgid "Everything in Premium"
+msgstr ""
+
+msgid "Everything you need to get started"
+msgstr ""
+
+msgid "Evolution of web architecture and user ownership"
+msgstr ""
+
+msgid "Exclusive materials"
+msgstr ""
+
+msgid "Expert-led curriculum"
+msgstr ""
+
+msgid "Explore Free Crypto Courses"
 msgstr ""
 
 msgid "Explore courses"
 msgstr ""
 
+msgid "Explore the world of digital finance"
+msgstr ""
+
+msgid "Explore upgrades"
+msgstr ""
+
+msgid "FEATURED STORY"
+msgstr ""
+
+msgid "FLEXIBLE LEARNING"
+msgstr ""
+
+msgid "FREE COURSE"
+msgstr ""
+
+msgid "FREQUENTLY ASKED QUESTIONS"
+msgstr ""
+
+msgid "Featured courses"
+msgstr ""
+
+msgid "Featured story"
+msgstr ""
+
+msgid "Features"
+msgstr ""
+
+msgid "Filter articles by category"
+msgstr ""
+
+msgid "Filter courses by difficulty"
+msgstr ""
+
+msgid "Find articles"
+msgstr ""
+
+msgid "Find quick answers or connect with our friendly support team."
+msgstr ""
+
+msgid "First name"
+msgstr ""
+
+msgid "Fixed supply, halvings, and issuance schedule"
+msgstr ""
+
+msgid "Focusing on long-term fundamentals, verifiable on-chain activity, and disciplined learning helps avoid emotional decision-making."
+msgstr ""
+
+msgid "Follow guided paths from essential concepts to advanced topics."
+msgstr ""
+
+msgid "Forgot password?"
+msgstr ""
+
+msgid "Free"
+msgstr ""
+
+msgid "Free courses"
+msgstr ""
+
+msgid "From identity to creator economies, discover how ownership is evolving."
+msgstr ""
+
+msgid "Full course library"
+msgstr ""
+
+msgid "Full name"
+msgstr ""
+
+msgid "Gas fees, proof-of-stake validators, and layer-2 rollups"
+msgstr ""
+
+msgid "Georgian"
+msgstr ""
+
+msgid "Get help"
+msgstr ""
+
+msgid "Get help from our team at support@cryptolearn.com"
+msgstr ""
+
+msgid "Get to know decentralized exchanges, lending, liquidity, and risk."
+msgstr ""
+
+msgid "Global by design"
+msgstr ""
+
+msgid "Go Pro"
+msgstr ""
+
+msgid "Go deeper with expert support and resources."
+msgstr ""
+
+msgid "Go to the Log in page and select Forgot password? to receive password recovery instructions for your account."
+msgstr ""
+
 msgid "Help and disclaimers"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "Hot wallets, cold storage, and seed phrase fundamentals"
+msgstr ""
+
+msgid "How Blockchains Reach Agreement"
+msgstr ""
+
+msgid "How Can We Help You?"
+msgstr ""
+
+msgid "How Ethereum coordinates applications and value across the open internet."
+msgstr ""
+
+msgid "How decentralized exchanges and liquidity pools work"
+msgstr ""
+
+msgid "How do I reset my password?"
+msgstr ""
+
+msgid "How mining secures blocks and confirms transactions"
+msgstr ""
+
+msgid "In earlier eras of the web, accounts, content, and digital items lived inside platform-controlled databases."
+msgstr ""
+
+msgid "Instead of overwhelming jargon or hype, we focus on structured, plain-language education and practical knowledge—so you can make informed decisions with confidence."
+msgstr ""
+
+msgid "Introduction to Cryptocurrency"
+msgstr ""
+
+msgid "Introduction to DeFi"
+msgstr ""
+
+msgid "Introduction to Web3"
+msgstr ""
+
+msgid "Invest in knowledge at a level that works for you. Change or cancel anytime."
+msgstr ""
+
+msgid "Is CryptoLearn suitable for complete beginners?"
+msgstr ""
+
+msgid "Join a community building the future"
+msgstr ""
+
+msgid "Join our community"
+msgstr ""
+
+msgid "KNOWLEDGE OVER NOISE"
 msgstr ""
 
 msgid "Keep it going!"
 msgstr ""
 
+msgid "Key terminology and avoiding common misconceptions"
+msgstr ""
+
+msgid "LEARN AT YOUR PACE"
+msgstr ""
+
+msgid "LEARN WITH CONFIDENCE"
+msgstr ""
+
+msgid "LEARN. CONNECT. GROW TOGETHER."
+msgstr ""
+
+msgid "LEARNER DASHBOARD"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Language updated to English."
+msgstr ""
+
+msgid "Language updated to Georgian."
+msgstr ""
+
+msgid "Last name"
+msgstr ""
+
+msgid "Latest articles"
+msgstr ""
+
+msgid "Latest crypto insights"
+msgstr ""
+
+msgid "Learn differently. Understand deeply."
+msgstr ""
+
+msgid "Learn more"
+msgstr ""
+
+msgid "Learn security, risk awareness, and good habits from day one."
+msgstr ""
+
+msgid "Learn the technology powering a new generation of the internet."
+msgstr ""
+
+msgid "Learn together"
+msgstr ""
+
+msgid "Learners"
+msgstr ""
+
+msgid "Learning"
+msgstr ""
+
+msgid "Learning & subscription"
+msgstr ""
+
+msgid "Learning notifications"
+msgstr ""
+
+msgid "Learning notifications enabled."
+msgstr ""
+
+msgid "Learning notifications paused."
+msgstr ""
+
+msgid "Learning overview"
+msgstr ""
+
+msgid "Log in"
+msgstr ""
+
+msgid "Log out"
+msgstr ""
+
+msgid "MOST POPULAR"
+msgstr ""
+
+msgid "Made for beginners"
+msgstr ""
+
+msgid "Make CryptoLearn work the way you want."
+msgstr ""
+
+msgid "Make crypto education accessible to all."
+msgstr ""
+
+msgid "Manage subscription"
+msgstr ""
+
+msgid "Manage your profile, learning experience, and account security."
+msgstr ""
+
+msgid "Members"
+msgstr ""
+
+msgid "Mission and vision"
+msgstr ""
+
+msgid "My learning"
+msgstr ""
+
+msgid "New password"
+msgstr ""
+
+msgid "New password must be at least 8 characters."
+msgstr ""
+
+msgid "New passwords do not match."
+msgstr ""
+
+msgid "News"
+msgstr ""
+
+msgid "No saved articles yet"
+msgstr ""
+
+msgid "No. CryptoLearn is strictly an educational platform and does not provide personalized investment, legal, or financial advice."
+msgstr ""
+
+msgid "OUR MISSION"
+msgstr ""
+
+msgid "OUR STORY"
+msgstr ""
+
+msgid "OUR VISION"
+msgstr ""
+
+msgid "Ocean Violet"
+msgstr ""
+
+msgid "On-chain lending, borrowing, and collateralization"
+msgstr ""
+
+msgid "Origins of Bitcoin and its peer-to-peer design"
+msgstr ""
+
+msgid "POPULAR TOPICS"
+msgstr ""
+
+msgid "Page not found"
+msgstr ""
+
+msgid "Password"
+msgstr ""
+
+msgid "Password must be at least 8 characters long."
+msgstr ""
+
+msgid "Password recovery, login, and security assistance."
+msgstr ""
+
+msgid "Password updated successfully."
+msgstr ""
+
+msgid "Passwords do not match."
+msgstr ""
+
+msgid "Personal information"
+msgstr ""
+
+msgid "Personal information saved."
+msgstr ""
+
+msgid "Phone (optional)"
+msgstr ""
+
+msgid "Please enter your current password."
+msgstr ""
+
+msgid "Practical resources that turn complex ideas into knowledge you can use."
+msgstr ""
+
+msgid "Preferences"
+msgstr ""
+
+msgid "Premium"
+msgstr ""
+
+msgid "Premium articles"
+msgstr ""
+
+msgid "Priority support"
+msgstr ""
+
+msgid "Pro"
+msgstr ""
+
+msgid "Profile"
+msgstr ""
+
+msgid "Profile badge updated."
+msgstr ""
+
+msgid "Progress certificates"
+msgstr ""
+
+msgid "Progress tracking"
+msgstr ""
+
+msgid "Proof of work, proof of stake, and consensus made clear for everyone."
+msgstr ""
+
+msgid "Protect your CryptoLearn account."
+msgstr ""
+
+msgid "Protect your assets with practical wallet and security knowledge."
+msgstr ""
+
+msgid "Public ledgers, transactions, and network participants"
+msgstr ""
+
+msgid "READING LIST"
+msgstr ""
+
+msgid "Read featured article"
+msgstr ""
+
+msgid "Read more"
+msgstr ""
+
+msgid "Reading Crypto Markets Responsibly"
+msgstr ""
+
+msgid "Repeat password"
+msgstr ""
+
+msgid "Repeat your password"
+msgstr ""
+
+msgid "Roughly every four years, the block reward paid to miners is cut in half—an event known as the halving—gradually slowing the rate at which new bitcoins enter circulation."
+msgstr ""
+
+msgid "Royal Purple"
+msgstr ""
+
+msgid "SIMPLE, TRANSPARENT PRICING"
+msgstr ""
+
+msgid "START YOUR JOURNEY"
+msgstr ""
+
+msgid "STAY INFORMED"
+msgstr ""
+
+msgid "Safe & responsible"
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+msgid "Save course progress, join the community, and learn at your own pace."
+msgstr ""
+
+msgid "Saved articles"
+msgstr ""
+
+msgid "Security"
+msgstr ""
+
+msgid "Selected free courses"
+msgstr ""
+
+msgid "Send me learning updates"
+msgstr ""
+
+msgid "Settings & Preferences"
+msgstr ""
+
+msgid "Sign in"
+msgstr ""
+
+msgid "Sign in to continue your crypto learning journey."
+msgstr ""
+
+msgid "Sign in to your account"
+msgstr ""
+
+msgid "Sign up"
+msgstr ""
+
+msgid "Signing in..."
+msgstr ""
+
+msgid "Smart contract risk, slippage, and protocol evaluation"
+msgstr ""
+
+msgid "Smart contracts and programmable application logic"
+msgstr ""
+
+msgid "Something went wrong"
+msgstr ""
+
+msgid "Something went wrong."
+msgstr ""
+
+msgid "Spotting phishing attempts, fake links, and social scams"
+msgstr ""
+
+msgid "Start for free"
+msgstr ""
+
 msgid "Start learning"
+msgstr ""
+
+msgid "Stay current with thoughtful reporting, useful explainers, and balanced market context."
+msgstr ""
+
+msgid "Structured content reviewed for clarity and accuracy."
+msgstr ""
+
+msgid "Structured learning"
+msgstr ""
+
+msgid "Subscription"
+msgstr ""
+
+msgid "Subscription plans"
+msgstr ""
+
+msgid "Subscription support"
+msgstr ""
+
+msgid "Subscriptions"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+msgid "Support options"
+msgstr ""
+
+msgid "Switch between light and dark appearance"
+msgstr ""
+
+msgid "Switched to Dark mode."
+msgstr ""
+
+msgid "Switched to Light mode."
+msgstr ""
+
+msgid "Teal Surge"
+msgstr ""
+
+msgid "Technical assistance"
+msgstr ""
+
+msgid "The page or lesson you are looking for does not exist or has been moved."
+msgstr ""
+
+msgid "Today, Ethereum serves as a foundational settlement layer for decentralized applications, digital assets, and layer-2 scaling networks."
+msgstr ""
+
+msgid "Toggle menu"
+msgstr ""
+
+msgid "Toggle password visibility"
+msgstr ""
+
+msgid "Toggle theme"
+msgstr ""
+
+msgid "Track your learning, revisit saved insights, and manage your CryptoLearn plan."
+msgstr ""
+
+msgid "Track your progress"
+msgstr ""
+
+msgid "Troubleshoot courses, video, and platform access."
+msgstr ""
+
+msgid "Try again"
+msgstr ""
+
+msgid "Two-factor authentication"
+msgstr ""
+
+msgid "Two-factor authentication disabled."
+msgstr ""
+
+msgid "Two-factor authentication enabled."
 msgstr ""
 
 msgid "Understand Crypto."
 msgstr ""
 
+msgid "Understand digital currencies, how they work, and why they matter."
+msgstr ""
+
+msgid "Understand lending, swapping, and liquidity through real-world analogies."
+msgstr ""
+
+msgid "Understand ownership, identity, dApps, and the decentralized web."
+msgstr ""
+
+msgid "Understanding the fundamentals—how public ledgers record transactions, why cryptographic keys secure ownership, and what differentiates major networks—helps learners separate lasting utility from short-term market noise."
+msgstr ""
+
+msgid "Unexpected error"
+msgstr ""
+
+msgid "Unlike traditional currencies whose supply can expand through policy decisions, Bitcoin enforces a predictable issuance schedule capped at 21 million coins."
+msgstr ""
+
+msgid "Unlock the complete learning experience."
+msgstr ""
+
+msgid "Update password"
+msgstr ""
+
+msgid "Update your photo and personal details."
+msgstr ""
+
+msgid "Upgrade to Premium"
+msgstr ""
+
+msgid "View all courses"
+msgstr ""
+
+msgid "Visit news"
+msgstr ""
+
+msgid "Visit news hub"
+msgstr ""
+
+msgid "WHY CHOOSE US"
+msgstr ""
+
+msgid "Wallet-based identity and decentralized applications"
+msgstr ""
+
+msgid "We break down barriers with free foundational courses, inclusive language, and learning experiences built around real people."
+msgstr ""
+
+msgid "We envision a world where anyone can confidently understand and engage with open, digital financial systems."
+msgstr ""
+
+msgid "We hit a snag while loading this section. You can try again or return to the home page."
+msgstr ""
+
+msgid "We make the ideas shaping digital finance clear, practical, and accessible to everyone."
+msgstr ""
+
+msgid "Web3 introduces portable cryptographic wallets and verifiable digital assets so users and creators can carry their identity and creations across applications."
+msgstr ""
+
+msgid "Webinars & downloads"
+msgstr ""
+
+msgid "Welcome back"
+msgstr ""
+
+msgid "What Digital Ownership Means for Web3"
+msgstr ""
+
+msgid "What cryptocurrency means, why it exists, and how to approach this evolving space with confidence and curiosity."
+msgstr ""
+
+msgid "What makes digital currency different from traditional money"
+msgstr ""
+
+msgid "What you will cover"
+msgstr ""
+
+msgid "Without a central administrator, thousands of independent computers still need a reliable way to agree on which transactions are valid."
+msgstr ""
+
+msgid "YOUR ACCOUNT"
+msgstr ""
+
+msgid "Yes. Core introductory courses and lessons are available at no cost so you can start learning right away."
+msgstr ""
+
+msgid "Yes. Our foundational courses assume no prior knowledge and explain each concept in plain language."
+msgstr ""
+
+msgid "Yes. You can manage or cancel your subscription anytime from your account subscription settings before your next billing cycle."
+msgstr ""
+
+msgid "Your courses"
+msgstr ""
+
+msgid "Your current plan:"
+msgstr ""
+
+msgid "Your learning journey starts here"
+msgstr ""
+
+msgid "Your name"
+msgstr ""
+
 msgid "Your progress"
+msgstr ""
+
+msgid "Your saved activity and current plan."
 msgstr ""
 
 msgid "active learners worldwide"
 msgstr ""
 
-msgid "courses"
-msgstr ""
-
-msgid "english"
-msgstr ""
-
-msgid "georgian"
-msgstr ""
-
-msgid "insights"
-msgstr ""
-
-msgid "login"
-msgstr ""
-
-msgid "logout"
-msgstr ""
-
-msgid "pricing"
-msgstr ""
-
-msgid "signup"
+msgid "forever"
 msgstr ""

@@ -1,0 +1,1 @@
+configurations folder for application settings, environmental variables and essential data

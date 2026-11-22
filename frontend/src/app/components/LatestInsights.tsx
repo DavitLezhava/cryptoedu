@@ -1,7 +1,9 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { usePreferences } from "@/lib/preferences";
 
 interface InsightArticle {
   id: string;
@@ -13,42 +15,6 @@ interface InsightArticle {
   gradientClass: string;
   iconType: "bitcoin" | "diamond" | "infinity";
 }
-
-const INSIGHTS: InsightArticle[] = [
-  {
-    id: "bitcoin-fixed-supply",
-    category: "Bitcoin",
-    date: "Mar 18, 2026",
-    title: "Why Bitcoin's Fixed Supply Changes the Conversation",
-    excerpt:
-      "A beginner-friendly look at scarcity, issuance, and the 21 million limit.",
-    href: "#insight-bitcoin-fixed-supply",
-    gradientClass: "from-[#E66400] via-[#F28C00] to-[#F7B500]",
-    iconType: "bitcoin",
-  },
-  {
-    id: "ethereum-settlement-layer",
-    category: "Ethereum",
-    date: "Mar 16, 2026",
-    title: "Ethereum: The Global Settlement Layer Explained",
-    excerpt:
-      "How Ethereum coordinates applications and value across the open internet.",
-    href: "#insight-ethereum-settlement-layer",
-    gradientClass: "from-[#17288C] via-[#1D3FC4] to-[#295CE6]",
-    iconType: "diamond",
-  },
-  {
-    id: "defi-without-jargon",
-    category: "DeFi",
-    date: "Mar 14, 2026",
-    title: "DeFi Without the Jargon: A Practical Guide",
-    excerpt:
-      "Understand lending, swapping, and liquidity through real-world analogies.",
-    href: "#insight-defi-without-jargon",
-    gradientClass: "from-[#9B1C6E] via-[#C4277A] to-[#E03B8B]",
-    iconType: "infinity",
-  },
-];
 
 function InsightBannerArtwork({ type }: { type: InsightArticle["iconType"] }) {
   if (type === "bitcoin") {
@@ -91,43 +57,84 @@ function InsightBannerArtwork({ type }: { type: InsightArticle["iconType"] }) {
 }
 
 export default function LatestInsights() {
+  const { t } = usePreferences();
+
+  const insights: InsightArticle[] = [
+    {
+      id: "bitcoin-fixed-supply",
+      category: t("Bitcoin"),
+      date: "Mar 18, 2026",
+      title: t("Why Bitcoin's Fixed Supply Changes the Conversation"),
+      excerpt: t(
+        "A beginner-friendly look at scarcity, issuance, and the 21 million limit."
+      ),
+      href: "/news",
+      gradientClass: "from-[#E66400] via-[#F28C00] to-[#F7B500]",
+      iconType: "bitcoin",
+    },
+    {
+      id: "ethereum-settlement-layer",
+      category: t("Ethereum"),
+      date: "Mar 16, 2026",
+      title: t("Ethereum: The Global Settlement Layer Explained"),
+      excerpt: t(
+        "How Ethereum coordinates applications and value across the open internet."
+      ),
+      href: "/news",
+      gradientClass: "from-[#17288C] via-[#1D3FC4] to-[#295CE6]",
+      iconType: "diamond",
+    },
+    {
+      id: "defi-without-jargon",
+      category: t("DeFi"),
+      date: "Mar 14, 2026",
+      title: t("DeFi Without the Jargon: A Practical Guide"),
+      excerpt: t(
+        "Understand lending, swapping, and liquidity through real-world analogies."
+      ),
+      href: "/news",
+      gradientClass: "from-[#9B1C6E] via-[#C4277A] to-[#E03B8B]",
+      iconType: "infinity",
+    },
+  ];
+
   return (
     <section
       id="insights"
-      className="bg-[#F8FAFC] text-slate-900 pb-24 pt-4 px-4 sm:px-6 lg:px-8"
+      className="bg-slate-50 dark:bg-[#0B0D1E] text-slate-900 dark:text-white pb-24 pt-4 px-4 sm:px-6 lg:px-8 transition-colors duration-300"
     >
       <div className="max-w-7xl mx-auto">
         {/* Eyebrow */}
-        <p className="text-xs font-bold tracking-widest uppercase text-[#635BFF] mb-2">
-          STAY INFORMED
+        <p className="text-xs font-bold tracking-widest uppercase text-[#7C3AED] dark:text-[#8B5CF6] mb-2">
+          {t("STAY INFORMED")}
         </p>
 
         {/* Section Header + Link */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0F172A]">
-              Latest crypto insights
+            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+              {t("Latest crypto insights")}
             </h2>
-            <p className="mt-2 text-base text-slate-500">
-              Clear, balanced updates without the hype.
+            <p className="mt-2 text-base text-slate-600 dark:text-slate-400">
+              {t("Clear, balanced updates without the hype.")}
             </p>
           </div>
 
-          <a
-            href="#news-hub"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#635BFF] hover:text-[#4F46E5] transition-colors shrink-0"
+          <Link
+            href="/news"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#7C3AED] dark:text-[#8B5CF6] hover:text-[#6D28D9] dark:hover:text-[#A78BFA] transition-colors shrink-0"
           >
-            <span>Visit news hub</span>
+            <span>{t("Visit news hub")}</span>
             <ArrowRight className="w-4 h-4" />
-          </a>
+          </Link>
         </div>
 
         {/* Insights Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {INSIGHTS.map((article) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {insights.map((article) => (
             <article
               key={article.id}
-              className="group bg-white rounded-2xl border border-slate-200/80 shadow-2xs hover:shadow-md transition-all overflow-hidden flex flex-col"
+              className="group bg-white dark:bg-[#101429] rounded-2xl border border-slate-200/90 dark:border-indigo-500/15 shadow-2xs dark:shadow-none hover:shadow-md hover:border-indigo-300 dark:hover:border-indigo-500/35 transition-all overflow-hidden flex flex-col"
             >
               {/* Top Gradient Banner */}
               <div
@@ -141,34 +148,34 @@ export default function LatestInsights() {
                 <div>
                   {/* Category + Date */}
                   <div className="flex items-center justify-between gap-3 mb-3 text-xs">
-                    <span className="font-semibold text-[#635BFF]">
+                    <span className="font-semibold text-[#7C3AED] dark:text-[#8B5CF6]">
                       {article.category}
                     </span>
-                    <time className="text-slate-400 tabular-nums">
+                    <time className="text-slate-500 dark:text-slate-400 tabular-nums">
                       {article.date}
                     </time>
                   </div>
 
                   {/* Title */}
-                  <h3 className="text-xl sm:text-2xl font-bold text-[#0F172A] group-hover:text-[#635BFF] transition-colors leading-snug">
+                  <h3 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white group-hover:text-[#7C3AED] dark:group-hover:text-[#A78BFA] transition-colors leading-snug">
                     {article.title}
                   </h3>
 
                   {/* Excerpt */}
-                  <p className="mt-2.5 text-sm sm:text-base text-slate-500 leading-relaxed">
+                  <p className="mt-2.5 text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">
                     {article.excerpt}
                   </p>
                 </div>
 
                 {/* Read More Link */}
                 <div className="mt-6 pt-2">
-                  <a
+                  <Link
                     href={article.href}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#635BFF] hover:text-[#4F46E5] transition-colors"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#7C3AED] dark:text-[#8B5CF6] hover:text-[#6D28D9] dark:hover:text-[#A78BFA] transition-colors"
                   >
-                    <span>Read more</span>
+                    <span>{t("Read more")}</span>
                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
-                  </a>
+                  </Link>
                 </div>
               </div>
             </article>

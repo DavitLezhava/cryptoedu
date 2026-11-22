@@ -43,6 +43,7 @@ def create_app():
 
     csrf.init_app(app)
     login_manager.init_app(app)
+    
     db.init_app(app)
     migrate.init_app(app, db)
     babel.init_app(app, locale_selector=get_locale)

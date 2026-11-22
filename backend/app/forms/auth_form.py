@@ -2,7 +2,6 @@ from flask_wtf import FlaskForm
 from wtforms import StringField, PasswordField, SubmitField, IntegerField, EmailField
 from wtforms.validators import DataRequired, Email, Length, EqualTo, Regexp, Optional, NumberRange
 
-
 class SignupForm(FlaskForm):
     class Meta:
         csrf = False  # JSON API uses token/session auth instead of HTML form CSRF tokens

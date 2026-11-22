@@ -52,7 +52,6 @@ export default function Footer() {
   return (
     <footer className="bg-[#0B0D1E] text-slate-300">
       {/* Top Indigo/Purple Accent Strip[cite: 10, 11] */}
-      <div className="h-6 w-full bg-gradient-to-r from-[#43248A] via-[#5329A8] to-[#3B1E7A]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-10">
         {/* Main Footer Grid[cite: 10, 11] */}

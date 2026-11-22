@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-21 22:58+0400\n"
-"PO-Revision-Date: 2026-11-21 21:09+0400\n"
+"POT-Creation-Date: 2026-11-22 13:12+0400\n"
+"PO-Revision-Date: 2026-11-22 13:11+0400\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ka\n"
 "Language-Team: ka <LL@li.org>\n"
@@ -18,65 +18,1221 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
 
+msgid "/ month"
+msgstr "/ თვეში"
+
+msgid "1 course"
+msgstr "1 კურსი"
+
+msgid "5 min read"
+msgstr "წასაკითხად 5 წთ"
+
+msgid "6 min read"
+msgstr "წასაკითხად 6 წთ"
+
+msgid "7 min read"
+msgstr "წასაკითხად 7 წთ"
+
 #, python-format
 msgid "72% complete"
 msgstr "72% შესრულებული"
 
+msgid "8 min read"
+msgstr "წასაკითხად 8 წთ"
+
+msgid "A Beginner’s Guide to the Next Era of Digital Money"
+msgstr "დამწყების გზამკვლევი ციფრული ფულის ახალ ეპოქაში"
+
+msgid "A beginner-friendly look at scarcity, issuance, and the 21 million limit."
+msgstr ""
+"დამწყებთათვის გასაგები მიმოხილვა სიმწირეზე, გამოშვებასა და 21 მილიონის "
+"ლიმიტზე."
+
+msgid ""
+"A calm, educational framework for interpreting volatility and market "
+"cycles."
+msgstr ""
+"მშვიდი, საგანმანათლებლო ჩარჩო მერყეობისა და ბაზრის ციკლების "
+"გასაანალიზებლად."
+
+msgid "A future shaped by informed participation."
+msgstr "მომავალი, რომელსაც ინფორმირებული მონაწილეობა ქმნის."
+
+msgid "ABOUT CRYPTOLEARN"
+msgstr "CRYPTOLEARN-ის შესახებ"
+
+msgid "ACTIVE SUBSCRIPTION"
+msgstr "აქტიური გამოწერა"
+
+msgid "About"
+msgstr "ჩვენ შესახებ"
+
+msgid "Account help"
+msgstr "ანგარიშის დახმარება"
+
+msgid "Account settings"
+msgstr "ანგარიშის პარამეტრები"
+
+msgid "Account settings sections"
+msgstr "ანგარიშის პარამეტრების განყოფილებები"
+
+msgid "Accounts, transactions, and the Ethereum Virtual Machine"
+msgstr "ანგარიშები, ტრანზაქციები და Ethereum-ის ვირტუალური მანქანა"
+
+msgid "Add an extra layer of account security"
+msgstr "დაამატე ანგარიშის უსაფრთხოების დამატებითი ფენა"
+
+msgid "Advanced courses"
+msgstr "მოწინავე კურსები"
+
+msgid "Advanced lessons"
+msgstr "მოწინავე გაკვეთილები"
+
+msgid "Age"
+msgstr "ასაკი"
+
+msgid "Age must be between 13 and 120."
+msgstr "ასაკი უნდა იყოს 13-დან 120 წლამდე."
+
+msgid "All courses"
+msgstr "ყველა კურსი"
+
+msgid "All educational courses"
+msgstr "ყველა საგანმანათლებლო კურსი"
+
+msgid "Already have an account?"
+msgstr "უკვე გაქვს ანგარიში?"
+
+msgid "Amber Ember"
+msgstr "ქარვის ნაპერწკალი"
+
+msgid "Answers, without the wait"
+msgstr "პასუხები ლოდინის გარეშე"
+
+msgid ""
+"Approaching crypto with curiosity and clear risk awareness starts with "
+"mastering the basics before exploring specialized applications."
+msgstr ""
+"კრიპტოსადმი ცნობისმოყვარეობითა და რისკების მკაფიო გააზრებით მიდგომა "
+"საფუძვლების ათვისებით იწყება, სანამ სპეციალიზებულ აპლიკაციებს შეისწავლი."
+
+msgid "Are free courses really free?"
+msgstr "უფასო კურსები ნამდვილად უფასოა?"
+
+msgid "Ask questions and grow with a global community of learners."
+msgstr "დასვი კითხვები და გაიზარდე შემსწავლელთა გლობალურ საზოგადოებასთან ერთად."
+
+msgid "At least 8 characters"
+msgstr "მინიმუმ 8 სიმბოლო"
+
+msgid "Available courses"
+msgstr "ხელმისაწვდომი კურსები"
+
+msgid "Average completion"
+msgstr "საშუალო დასრულება"
+
+msgid "Average progress"
+msgstr "საშუალო პროგრესი"
+
+msgid "Back to home"
+msgstr "მთავარ გვერდზე დაბრუნება"
+
+msgid "Balanced & responsible"
+msgstr "დაბალანსებული და პასუხისმგებლიანი"
+
+msgid "Basic learning materials"
+msgstr "საბაზისო სასწავლო მასალები"
+
+msgid "Begin with clear, expert-led lessons built for every level."
+msgstr "დაიწყე მკაფიო, ექსპერტების მიერ შექმნილი გაკვეთილებით ყველა დონისთვის."
+
+msgid "Billing, plan changes, cancellations, and receipts."
+msgstr "გადახდები, გეგმის შეცვლა, გაუქმება და ქვითრები."
+
+msgid "Bitcoin"
+msgstr "ბიტკოინი"
+
+msgid "Bitcoin Basics"
+msgstr "ბიტკოინის საფუძვლები"
+
+msgid "Blockchain Fundamentals"
+msgstr "ბლოკჩეინის საფუძვლები"
+
+msgid "Blocks, cryptographic hashes, and immutability"
+msgstr "ბლოკები, კრიპტოგრაფიული ჰეშები და უცვლელობა"
+
+msgid "Bookmark useful stories in News to build your personal reading list."
+msgstr "მონიშნე სასარგებლო სტატიები სიახლეებში პირადი საკითხავი სიის შესაქმნელად."
+
+msgid "Bookmarked articles"
+msgstr "მონიშნული სტატიები"
+
+msgid "Browse all courses"
+msgstr "ყველა კურსის ნახვა"
+
 msgid "Build Your Future."
-msgstr "აიშენე მომავალი"
+msgstr "აიშენე შენი მომავალი."
+
+msgid ""
+"Build lasting knowledge through clear, practical lessons. No prior "
+"experience required."
+msgstr ""
+"შექმენი მყარი ცოდნა მკაფიო და პრაქტიკული გაკვეთილებით. წინასწარი "
+"გამოცდილება საჭირო არ არის."
+
+msgid "Build momentum with clear milestones and course completion."
+msgstr "შექმენი ტემპი მკაფიო ეტაპებითა და კურსების დასრულებით."
+
+msgid "Build strong foundations at your own pace."
+msgstr "შექმენი მყარი საფუძველი შენი ტემპით."
+
+msgid "Build your foundation with free courses and community access."
+msgstr "შექმენი საფუძველი უფასო კურსებითა და საზოგადოებაზე წვდომით."
+
+msgid ""
+"By comparing liquidity pools to community-funded currency exchange "
+"booths, newcomers can grasp how automated market makers operate without "
+"complex math."
+msgstr ""
+"ლიკვიდურობის აუზების საზოგადოებრივ ვალუტის გადამცვლელ პუნქტებთან "
+"შედარებით, დამწყებებს შეუძლიათ რთული მათემატიკის გარეშე გაიგონ, როგორ "
+"მუშაობენ ავტომატური მარკეტ-მეიკერები."
+
+msgid "CONTINUE LEARNING"
+msgstr "სწავლის გაგრძელება"
+
+msgid "CRYPTOLEARN SUPPORT"
+msgstr "CRYPTOLEARN-ის მხარდაჭერა"
+
+msgid "Can I cancel my subscription anytime?"
+msgstr "შემიძლია გამოწერის გაუქმება ნებისმიერ დროს?"
+
+msgid "Cancel"
+msgstr "გაუქმება"
+
+msgid "Change password"
+msgstr "პაროლის შეცვლა"
+
+msgid "Change photo"
+msgstr "ფოტოს შეცვლა"
+
+msgid "Choose Premium"
+msgstr "აირჩიე Premium"
+
+msgid "Choose Pro"
+msgstr "აირჩიე Pro"
+
+msgid "Choose Your Learning Plan"
+msgstr "აირჩიე შენი სასწავლო გეგმა"
+
+msgid "Choose badge style"
+msgstr "აირჩიე ბეჯის სტილი"
+
+msgid "Choose the plan that fits you"
+msgstr "აირჩიე შენზე მორგებული გეგმა"
+
+msgid "Choose your learning language"
+msgstr "აირჩიე სწავლის ენა"
+
+msgid "Clarity in a fast-moving world"
+msgstr "სიცხადე სწრაფად ცვალებად სამყაროში"
+
+msgid "Clear explanations start with what you know."
+msgstr "მკაფიო ახსნა იქიდან იწყება, რაც უკვე იცი."
+
+msgid "Clear, balanced updates without the hype."
+msgstr "მკაფიო, დაბალანსებული სიახლეები ზედმეტი აჟიოტაჟის გარეშე."
+
+msgid "Close"
+msgstr "დახურვა"
+
+msgid "Communities, governance, and real-world use cases"
+msgstr "საზოგადოებები, მართვა და რეალური გამოყენების მაგალითები"
+
+msgid "Community access"
+msgstr "წვდომა საზოგადოებაზე"
+
+msgid "Compare all features"
+msgstr "ყველა ფუნქციის შედარება"
+
+msgid "Confirm new password"
+msgstr "დაადასტურე ახალი პაროლი"
+
+msgid ""
+"Connect with curious learners, industry experts, and builders from around"
+" the world."
+msgstr ""
+"დაუკავშირდი ცნობისმოყვარე შემსწავლელებს, სფეროს ექსპერტებსა და "
+"შემქმნელებს მთელი მსოფლიოდან."
+
+msgid "Consensus concepts and public vs. permissioned networks"
+msgstr "კონსენსუსის კონცეფციები და საჯარო vs. ნებართვიანი ქსელები"
+
+msgid ""
+"Consensus mechanisms such as Proof of Work and Proof of Stake align "
+"economic incentives so honest participation keeps the shared ledger "
+"secure."
+msgstr ""
+"კონსენსუსის მექანიზმები, როგორიცაა Proof of Work და Proof of Stake, "
+"ათანხმებს ეკონომიკურ სტიმულებს, რათა პატიოსანმა მონაწილეობამ საერთო "
+"რეესტრი უსაფრთხო შეინარჩუნოს."
+
+msgid "Contact support"
+msgstr "მხარდაჭერასთან დაკავშირება"
+
+msgid "Continue"
+msgstr "გაგრძელება"
+
+msgid "Could not sign up."
+msgstr "რეგისტრაცია ვერ მოხერხდა."
+
+msgid "Countries"
+msgstr "ქვეყნები"
+
+msgid "Course reminders and weekly progress"
+msgstr "კურსების შეხსენებები და ყოველკვირეული პროგრესი"
+
+msgid "Courses"
+msgstr "კურსები"
+
+msgid "Courses started"
+msgstr "დაწყებული კურსები"
+
+msgid "Create free account"
+msgstr "უფასო ანგარიშის შექმნა"
+
+msgid "Create one free"
+msgstr "შექმენი უფასოდ"
+
+msgid "Create your account"
+msgstr "შექმენი შენი ანგარიში"
+
+msgid "Creating account..."
+msgstr "ანგარიში იქმნება..."
 
 msgid "Crypto Education, Made Simple"
 msgstr "კრიპტო განათლება, შექმნილი ადვილად"
 
+msgid "Crypto News & Insights"
+msgstr "კრიპტო სიახლეები და ანალიტიკა"
+
+msgid "Crypto Wallets & Security"
+msgstr "კრიპტო საფულეები და უსაფრთხოება"
+
+msgid ""
+"Crypto markets operate 24/7 globally and can experience sharp price "
+"swings driven by liquidity, macro news, and sentiment."
+msgstr ""
+"კრიპტო ბაზრები მსოფლიოში 24/7 რეჟიმში მუშაობს და ლიკვიდურობის, "
+"მაკროსიახლეებისა და განწყობების გამო შესაძლოა ფასების მკვეთრი მერყეობა "
+"გამოიწვიოს."
+
+msgid "Crypto news"
+msgstr "კრიპტო სიახლეები"
+
+msgid "Crypto news & community"
+msgstr "კრიპტო სიახლეები და საზოგადოება"
+
+msgid ""
+"CryptoLearn was created around a simple belief: everyone deserves the "
+"opportunity to understand the technologies transforming money, ownership,"
+" and the internet."
+msgstr ""
+"CryptoLearn შეიქმნა მარტივი რწმენით: ყველას აქვს უფლება გაიგოს "
+"ტექნოლოგიები, რომლებიც ცვლიან ფულს, საკუთრებასა და ინტერნეტს."
+
+msgid "Current password"
+msgstr "მიმდინარე პაროლი"
+
+msgid "Current plan"
+msgstr "მიმდინარე გეგმა"
+
+msgid "Dark mode"
+msgstr "მუქი რეჟიმი"
+
 msgid "Day streak"
-msgstr "სთრექტი"
+msgstr "ზედიზედ დღეები"
 
-msgid "Discover cryptocurrency, blockchain, and Web3 through simple, accessible education designed for curious minds."
-msgstr "აღმოაჩინეთ კრიპტოვალუტა, ბლოკჩეინი და Web3 მარტივი, ხელმისაწვდომი საგანმანათლებლო მასალების მეშვეობით, რომლებიც ცნობისმოყვარე გონებისთვისაა შექმნილი."
+msgid "DeFi"
+msgstr "DeFi"
 
-#, fuzzy
+msgid "DeFi Without the Jargon: A Practical Guide"
+msgstr "DeFi ჟარგონის გარეშე: პრაქტიკული გზამკვლევი"
+
+msgid ""
+"Decentralized Finance (DeFi) recreates core financial primitives—such as "
+"lending, borrowing, and asset exchange—using transparent smart contracts "
+"instead of traditional intermediaries."
+msgstr ""
+"დეცენტრალიზებული ფინანსები (DeFi) ხელახლა ქმნის ძირითად ფინანსურ "
+"პრიმიტივებს — დასესხებას, გასესხებასა და აქტივების გაცვლას — ტრადიციული "
+"შუამავლების ნაცვლად გამჭვირვალე სმარტ-კონტრაქტებით."
+
+msgid ""
+"Digital money is built on open, verifiable networks that allow people to "
+"transfer value across borders without relying on a single central "
+"intermediary."
+msgstr ""
+"ციფრული ფული აგებულია ღია, გადამოწმებად ქსელებზე, რომლებიც ადამიანებს "
+"საშუალებას აძლევს გადარიცხონ ღირებულება საზღვრებს გარეთ ერთი ცენტრალური "
+"შუამავლის გარეშე."
+
+msgid ""
+"Discover cryptocurrency, blockchain, and Web3 through simple, accessible "
+"education designed for curious minds."
+msgstr ""
+"აღმოაჩინეთ კრიპტოვალუტა, ბლოკჩეინი და Web3 მარტივი, ხელმისაწვდომი "
+"საგანმანათლებლო მასალების მეშვეობით, რომლებიც ცნობისმოყვარე გონებისთვისაა"
+" შექმნილი."
+
+msgid "Discover smart contracts, gas, validators, and the Ethereum ecosystem."
+msgstr "აღმოაჩინე სმარტ-კონტრაქტები, გაზი, ვალიდატორები და Ethereum-ის ეკოსისტემა."
+
+msgid "Distributed nodes and peer-to-peer verification"
+msgstr "განაწილებული კვანძები და peer-to-peer გადამოწმება"
+
+msgid "Does CryptoLearn provide financial advice?"
+msgstr "გასცემს თუ არა CryptoLearn ფინანსურ რჩევებს?"
+
+msgid "Downloadable resources"
+msgstr "ჩამოსატვირთი რესურსები"
+
+msgid "Education"
+msgstr "განათლება"
+
+msgid "Education first, without hype or financial advice."
+msgstr "პირველ რიგში განათლება — აჟიოტაჟისა და ფინანსური რჩევების გარეშე."
+
+msgid "Educational webinars"
+msgstr "საგანმანათლებლო ვებინარები"
+
+msgid "Eight languages and an inclusive community."
+msgstr "რვა ენა და ინკლუზიური საზოგადოება."
+
+msgid "Email address"
+msgstr "ელფოსტის მისამართი"
+
+msgid "Empowering Everyone Through Crypto"
+msgstr "ყველას გაძლიერება კრიპტოს მეშვეობით"
+
+msgid "English"
+msgstr "ინგლისური"
+
+msgid "Enroll in a course and your completion progress will appear here."
+msgstr "ჩაეწერე კურსში და დასრულების პროგრესი აქ გამოჩნდება."
+
+msgid "Enrolled courses"
+msgstr "დარეგისტრირებული კურსები"
+
+msgid "Ethereum"
+msgstr "Ethereum"
+
+msgid "Ethereum Fundamentals"
+msgstr "Ethereum-ის საფუძვლები"
+
+msgid ""
+"Ethereum extends blockchain technology beyond simple peer-to-peer "
+"transfers by enabling programmable smart contracts that execute "
+"automatically when conditions are met."
+msgstr ""
+"Ethereum აფართოებს ბლოკჩეინ-ტექნოლოგიას მარტივი peer-to-peer "
+"გადარიცხვების მიღმა და უზრუნველყოფს პროგრამირებად სმარტ-კონტრაქტებს, "
+"რომლებიც პირობების შესრულებისას ავტომატურად სრულდება."
+
+msgid "Ethereum: The Global Settlement Layer Explained"
+msgstr "Ethereum: ახსნილი გლობალური ანგარიშსწორების ფენა"
+
+msgid "Everyday operational security habits for learners"
+msgstr "ყოველდღიური უსაფრთხოების ჩვევები შემსწავლელებისთვის"
+
+msgid "Everything in Premium"
+msgstr "ყველაფერი, რაც Premium-შია"
+
+msgid "Everything you need to get started"
+msgstr "ყველაფერი, რაც დასაწყებად გჭირდება"
+
+msgid "Evolution of web architecture and user ownership"
+msgstr "ვებ-არქიტექტურისა და მომხმარებლის საკუთრების ევოლუცია"
+
+msgid "Exclusive materials"
+msgstr "ექსკლუზიური მასალები"
+
+msgid "Expert-led curriculum"
+msgstr "ექსპერტების მიერ შექმნილი სასწავლო პროგრამა"
+
+msgid "Explore Free Crypto Courses"
+msgstr "უფასო კრიპტო კურსების ნახვა"
+
 msgid "Explore courses"
-msgstr "კურსები"
+msgstr "კურსების ნახვა"
+
+msgid "Explore the world of digital finance"
+msgstr "გამოიკვლიე ციფრული ფინანსების სამყარო"
+
+msgid "Explore upgrades"
+msgstr "გეგმების ნახვა"
+
+msgid "FEATURED STORY"
+msgstr "გამორჩეული სტატია"
+
+msgid "FLEXIBLE LEARNING"
+msgstr "მოქნილი სწავლა"
+
+msgid "FREE COURSE"
+msgstr "უფასო კურსი"
+
+msgid "FREQUENTLY ASKED QUESTIONS"
+msgstr "ხშირად დასმული კითხვები"
+
+msgid "Featured courses"
+msgstr "რჩეული კურსები"
+
+msgid "Featured story"
+msgstr "გამორჩეული მასალა"
+
+msgid "Features"
+msgstr "ფუნქციები"
+
+msgid "Filter articles by category"
+msgstr "სტატიების ფილტრაცია კატეგორიის მიხედვით"
+
+msgid "Filter courses by difficulty"
+msgstr "კურსების ფილტრაცია სირთულის მიხედვით"
+
+msgid "Find articles"
+msgstr "სტატიების პოვნა"
+
+msgid "Find quick answers or connect with our friendly support team."
+msgstr "იპოვე სწრაფი პასუხები ან დაუკავშირდი ჩვენს მხარდაჭერის გუნდს."
+
+msgid "First name"
+msgstr "სახელი"
+
+msgid "Fixed supply, halvings, and issuance schedule"
+msgstr "ფიქსირებული მიწოდება, ჰალვინგები და გამოშვების განრიგი"
+
+msgid ""
+"Focusing on long-term fundamentals, verifiable on-chain activity, and "
+"disciplined learning helps avoid emotional decision-making."
+msgstr ""
+"გრძელვადიან საფუძვლებზე, გადამოწმებად ონ-ჩეინ აქტივობასა და "
+"დისციპლინირებულ სწავლაზე ფოკუსირება ემოციური გადაწყვეტილებების თავიდან "
+"აცილებაში გვეხმარება."
+
+msgid "Follow guided paths from essential concepts to advanced topics."
+msgstr "მიჰყევი მართულ გზას ძირითადი ცნებებიდან მოწინავე თემებამდე."
+
+msgid "Forgot password?"
+msgstr "დაგავიწყდა პაროლი?"
+
+msgid "Free"
+msgstr "უფასო"
+
+msgid "Free courses"
+msgstr "უფასო კურსები"
+
+msgid "From identity to creator economies, discover how ownership is evolving."
+msgstr ""
+"იდენტობიდან შემქმნელთა ეკონომიკებამდე — აღმოაჩინე, როგორ იცვლება "
+"საკუთრება."
+
+msgid "Full course library"
+msgstr "კურსების სრული ბიბლიოთეკა"
+
+msgid "Full name"
+msgstr "სრული სახელი"
+
+msgid "Gas fees, proof-of-stake validators, and layer-2 rollups"
+msgstr "გაზის საკომისიოები, proof-of-stake ვალიდატორები და layer-2 როლაპები"
+
+msgid "Georgian"
+msgstr "ქართული"
+
+msgid "Get help"
+msgstr "დახმარების მიღება"
+
+msgid "Get help from our team at support@cryptolearn.com"
+msgstr "მიიღე დახმარება ჩვენი გუნდისგან მისამართზე support@cryptolearn.com"
+
+msgid "Get to know decentralized exchanges, lending, liquidity, and risk."
+msgstr "გაეცანი დეცენტრალიზებულ ბირჟებს, დაკრედიტებას, ლიკვიდურობასა და რისკებს."
+
+msgid "Global by design"
+msgstr "გლობალური თავისი არსით"
+
+msgid "Go Pro"
+msgstr "გადადი Pro-ზე"
+
+msgid "Go deeper with expert support and resources."
+msgstr "ჩაუღრმავდი თემებს ექსპერტების მხარდაჭერითა და რესურსებით."
+
+msgid ""
+"Go to the Log in page and select Forgot password? to receive password "
+"recovery instructions for your account."
+msgstr ""
+"გადადი შესვლის გვერდზე და აირჩიე „დაგავიწყდა პაროლი?“, რათა მიიღო "
+"ანგარიშის პაროლის აღდგენის ინსტრუქცია."
 
 msgid "Help and disclaimers"
 msgstr "დახმარება და პასუხისმგებლობის შეზღუდვა"
 
+msgid "Home"
+msgstr "მთავარი"
+
+msgid "Hot wallets, cold storage, and seed phrase fundamentals"
+msgstr "ცხელი საფულეები, ცივი საცავი და seed ფრაზის საფუძვლები"
+
+msgid "How Blockchains Reach Agreement"
+msgstr "როგორ აღწევენ ბლოკჩეინები შეთანხმებას"
+
+msgid "How Can We Help You?"
+msgstr "რით შეგვიძლია დაგეხმაროთ?"
+
+msgid "How Ethereum coordinates applications and value across the open internet."
+msgstr "როგორ აკოორდინებს Ethereum აპლიკაციებსა და ღირებულებას ღია ინტერნეტში."
+
+msgid "How decentralized exchanges and liquidity pools work"
+msgstr "როგორ მუშაობენ დეცენტრალიზებული ბირჟები და ლიკვიდურობის აუზები"
+
+msgid "How do I reset my password?"
+msgstr "როგორ აღვადგინო პაროლი?"
+
+msgid "How mining secures blocks and confirms transactions"
+msgstr "როგორ იცავს მაინინგი ბლოკებს და ადასტურებს ტრანზაქციებს"
+
+msgid ""
+"In earlier eras of the web, accounts, content, and digital items lived "
+"inside platform-controlled databases."
+msgstr ""
+"ვების წინა ეპოქებში ანგარიშები, კონტენტი და ციფრული ნივთები პლატფორმის "
+"მიერ კონტროლირებად ბაზებში ინახებოდა."
+
+msgid ""
+"Instead of overwhelming jargon or hype, we focus on structured, plain-"
+"language education and practical knowledge—so you can make informed "
+"decisions with confidence."
+msgstr ""
+"გადამეტებული ჟარგონისა და აჟიოტაჟის ნაცვლად, ყურადღებას ვამახვილებთ "
+"სტრუქტურირებულ, მარტივი ენით გადმოცემულ განათლებასა და პრაქტიკულ ცოდნაზე "
+"— რათა თავდაჯერებულად მიიღო გააზრებული გადაწყვეტილებები."
+
+msgid "Introduction to Cryptocurrency"
+msgstr "შესავალი კრიპტოვალუტებში"
+
+msgid "Introduction to DeFi"
+msgstr "შესავალი DeFi-ში"
+
+msgid "Introduction to Web3"
+msgstr "შესავალი Web3-ში"
+
+msgid ""
+"Invest in knowledge at a level that works for you. Change or cancel "
+"anytime."
+msgstr ""
+"ჩადე ინვესტიცია ცოდნაში შენთვის მოსახერხებელი დონით. შეცვალე ან გააუქმე "
+"ნებისმიერ დროს."
+
+msgid "Is CryptoLearn suitable for complete beginners?"
+msgstr "შესაფერისია თუ არა CryptoLearn სრული დამწყებებისთვის?"
+
+msgid "Join a community building the future"
+msgstr "შემოუერთდი საზოგადოებას, რომელიც მომავალს ქმნის"
+
+msgid "Join our community"
+msgstr "შემოუერთდი ჩვენს საზოგადოებას"
+
+msgid "KNOWLEDGE OVER NOISE"
+msgstr "ცოდნა ხმაურის ნაცვლად"
+
 msgid "Keep it going!"
 msgstr "ეგრე გააგრძელე!"
+
+msgid "Key terminology and avoiding common misconceptions"
+msgstr "ძირითადი ტერმინოლოგია და გავრცელებული მცდარი წარმოდგენების თავიდან აცილება"
+
+msgid "LEARN AT YOUR PACE"
+msgstr "ისწავლე შენი ტემპით"
+
+msgid "LEARN WITH CONFIDENCE"
+msgstr "ისწავლე თავდაჯერებულად"
+
+msgid "LEARN. CONNECT. GROW TOGETHER."
+msgstr "ისწავლე. დაუკავშირდი. გაიზარდე ერთად."
+
+msgid "LEARNER DASHBOARD"
+msgstr "შემსწავლელის დაფა"
+
+msgid "Language"
+msgstr "ენა"
+
+msgid "Language updated to English."
+msgstr "ენა განახლდა ინგლისურზე."
+
+msgid "Language updated to Georgian."
+msgstr "ენა განახლდა ქართულზე."
+
+msgid "Last name"
+msgstr "გვარი"
+
+msgid "Latest articles"
+msgstr "უახლესი სტატიები"
+
+msgid "Latest crypto insights"
+msgstr "უახლესი კრიპტო ანალიტიკა"
+
+msgid "Learn differently. Understand deeply."
+msgstr "ისწავლე განსხვავებულად. გაიგე სიღრმისეულად."
+
+msgid "Learn more"
+msgstr "მეტის გაგება"
+
+msgid "Learn security, risk awareness, and good habits from day one."
+msgstr "ისწავლე უსაფრთხოება, რისკების გააზრება და სწორი ჩვევები პირველივე დღიდან."
+
+msgid "Learn the technology powering a new generation of the internet."
+msgstr "ისწავლე ტექნოლოგია, რომელიც ინტერნეტის ახალ თაობას ამოძრავებს."
+
+msgid "Learn together"
+msgstr "ვისწავლოთ ერთად"
+
+msgid "Learners"
+msgstr "შემსწავლელები"
+
+msgid "Learning"
+msgstr "სწავლა"
+
+msgid "Learning & subscription"
+msgstr "სწავლა და გამოწერა"
+
+msgid "Learning notifications"
+msgstr "სასწავლო შეტყობინებები"
+
+msgid "Learning notifications enabled."
+msgstr "სასწავლო შეტყობინებები ჩაირთო."
+
+msgid "Learning notifications paused."
+msgstr "სასწავლო შეტყობინებები შეჩერდა."
+
+msgid "Learning overview"
+msgstr "სასწავლო მიმოხილვა"
+
+msgid "Log in"
+msgstr "შესვლა"
+
+msgid "Log out"
+msgstr "გასვლა"
+
+msgid "MOST POPULAR"
+msgstr "ყველაზე პოპულარული"
+
+msgid "Made for beginners"
+msgstr "შექმნილია დამწყებებისთვის"
+
+msgid "Make CryptoLearn work the way you want."
+msgstr "მოარგე CryptoLearn შენს სურვილებს."
+
+msgid "Make crypto education accessible to all."
+msgstr "გავხადოთ კრიპტო განათლება ყველასთვის ხელმისაწვდომი."
+
+msgid "Manage subscription"
+msgstr "გამოწერის მართვა"
+
+msgid "Manage your profile, learning experience, and account security."
+msgstr "მართე შენი პროფილი, სწავლის გამოცდილება და ანგარიშის უსაფრთხოება."
+
+msgid "Members"
+msgstr "წევრები"
+
+msgid "Mission and vision"
+msgstr "მისია და ხედვა"
+
+msgid "My learning"
+msgstr "ჩემი სწავლა"
+
+msgid "New password"
+msgstr "ახალი პაროლი"
+
+msgid "New password must be at least 8 characters."
+msgstr "ახალი პაროლი უნდა შედგებოდეს მინიმუმ 8 სიმბოლოსგან."
+
+msgid "New passwords do not match."
+msgstr "ახალი პაროლები არ ემთხვევა."
+
+msgid "News"
+msgstr "სიახლეები"
+
+msgid "No saved articles yet"
+msgstr "შენახული სტატიები ჯერ არ არის"
+
+msgid ""
+"No. CryptoLearn is strictly an educational platform and does not provide "
+"personalized investment, legal, or financial advice."
+msgstr ""
+"არა. CryptoLearn მხოლოდ საგანმანათლებლო პლატფორმაა და არ გასცემს "
+"ინდივიდუალურ საინვესტიციო, იურიდიულ ან ფინანსურ რჩევებს."
+
+msgid "OUR MISSION"
+msgstr "ჩვენი მისია"
+
+msgid "OUR STORY"
+msgstr "ჩვენი ისტორია"
+
+msgid "OUR VISION"
+msgstr "ჩვენი ხედვა"
+
+msgid "Ocean Violet"
+msgstr "ოკეანის იისფერი"
+
+msgid "On-chain lending, borrowing, and collateralization"
+msgstr "ონ-ჩეინ დაკრედიტება, დასესხება და უზრუნველყოფა"
+
+msgid "Origins of Bitcoin and its peer-to-peer design"
+msgstr "ბიტკოინის წარმოშობა და მისი peer-to-peer დიზაინი"
+
+msgid "POPULAR TOPICS"
+msgstr "პოპულარული თემები"
+
+msgid "Page not found"
+msgstr "გვერდი ვერ მოიძებნა"
+
+msgid "Password"
+msgstr "პაროლი"
+
+msgid "Password must be at least 8 characters long."
+msgstr "პაროლი უნდა იყოს მინიმუმ 8 სიმბოლო."
+
+msgid "Password recovery, login, and security assistance."
+msgstr "პაროლის აღდგენა, შესვლა და უსაფრთხოების მხარდაჭერა."
+
+msgid "Password updated successfully."
+msgstr "პაროლი წარმატებით განახლდა."
+
+msgid "Passwords do not match."
+msgstr "პაროლები არ ემთხვევა."
+
+msgid "Personal information"
+msgstr "პირადი ინფორმაცია"
+
+msgid "Personal information saved."
+msgstr "პირადი ინფორმაცია შენახულია."
+
+msgid "Phone (optional)"
+msgstr "ტელეფონი (არასავალდებულო)"
+
+msgid "Please enter your current password."
+msgstr "გთხოვთ, შეიყვანოთ მიმდინარე პაროლი."
+
+msgid "Practical resources that turn complex ideas into knowledge you can use."
+msgstr "პრაქტიკული რესურსები, რომლებიც რთულ იდეებს გამოსადეგ ცოდნად აქცევს."
+
+msgid "Preferences"
+msgstr "პარამეტრები"
+
+msgid "Premium"
+msgstr "Premium"
+
+msgid "Premium articles"
+msgstr "Premium სტატიები"
+
+msgid "Priority support"
+msgstr "პრიორიტეტული მხარდაჭერა"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Profile"
+msgstr "პროფილი"
+
+msgid "Profile badge updated."
+msgstr "პროფილის ბეჯი განახლდა."
+
+msgid "Progress certificates"
+msgstr "პროგრესის სერტიფიკატები"
+
+msgid "Progress tracking"
+msgstr "პროგრესის თვალყურის დევნება"
+
+msgid "Proof of work, proof of stake, and consensus made clear for everyone."
+msgstr "Proof of work, proof of stake და კონსენსუსი ყველასთვის გასაგებად."
+
+msgid "Protect your CryptoLearn account."
+msgstr "დაიცავი შენი CryptoLearn-ის ანგარიში."
+
+msgid "Protect your assets with practical wallet and security knowledge."
+msgstr "დაიცავი შენი აქტივები საფულისა და უსაფრთხოების პრაქტიკული ცოდნით."
+
+msgid "Public ledgers, transactions, and network participants"
+msgstr "საჯარო რეესტრები, ტრანზაქციები და ქსელის მონაწილეები"
+
+msgid "READING LIST"
+msgstr "საკითხავი სია"
+
+msgid "Read featured article"
+msgstr "გამორჩეული სტატიის წაკითხვა"
+
+msgid "Read more"
+msgstr "ვრცლად"
+
+msgid "Reading Crypto Markets Responsibly"
+msgstr "კრიპტო ბაზრების პასუხისმგებლიანი ანალიზი"
+
+msgid "Repeat password"
+msgstr "გაიმეორე პაროლი"
+
+msgid "Repeat your password"
+msgstr "გაიმეორე შენი პაროლი"
+
+msgid ""
+"Roughly every four years, the block reward paid to miners is cut in "
+"half—an event known as the halving—gradually slowing the rate at which "
+"new bitcoins enter circulation."
+msgstr ""
+"დაახლოებით ყოველ ოთხ წელიწადში მაინერების ბლოკის ჯილდო ნახევრდება — ამ "
+"მოვლენას ჰალვინგი ეწოდება — რაც თანდათან ანელებს მიმოქცევაში ახალი "
+"ბიტკოინების შემოსვლის ტემპს."
+
+msgid "Royal Purple"
+msgstr "სამეფო იისფერი"
+
+msgid "SIMPLE, TRANSPARENT PRICING"
+msgstr "მარტივი, გამჭვირვალე ფასები"
+
+msgid "START YOUR JOURNEY"
+msgstr "დაიწყე შენი მოგზაურობა"
+
+msgid "STAY INFORMED"
+msgstr "იყავი ინფორმირებული"
+
+msgid "Safe & responsible"
+msgstr "უსაფრთხო და პასუხისმგებლიანი"
+
+msgid "Save changes"
+msgstr "ცვლილებების შენახვა"
+
+msgid "Save course progress, join the community, and learn at your own pace."
+msgstr "შეინახე კურსის პროგრესი, შეუერთდი საზოგადოებას და ისწავლე შენი ტემპით."
+
+msgid "Saved articles"
+msgstr "შენახული სტატიები"
+
+msgid "Security"
+msgstr "უსაფრთხოება"
+
+msgid "Selected free courses"
+msgstr "შერჩეული უფასო კურსები"
+
+msgid "Send me learning updates"
+msgstr "გამომიგზავნე სასწავლო განახლებები"
+
+msgid "Settings & Preferences"
+msgstr "პარამეტრები და პრეფერენციები"
+
+msgid "Sign in"
+msgstr "შესვლა"
+
+msgid "Sign in to continue your crypto learning journey."
+msgstr "შედი ანგარიშში, რათა გააგრძელო კრიპტო სწავლის გზა."
+
+msgid "Sign in to your account"
+msgstr "შედი შენს ანგარიშში"
+
+msgid "Sign up"
+msgstr "რეგისტრაცია"
+
+msgid "Signing in..."
+msgstr "შესვლა მიმდინარეობს..."
+
+msgid "Smart contract risk, slippage, and protocol evaluation"
+msgstr "სმარტ-კონტრაქტის რისკი, სლიპეჯი და პროტოკოლის შეფასება"
+
+msgid "Smart contracts and programmable application logic"
+msgstr "სმარტ-კონტრაქტები და პროგრამირებადი აპლიკაციის ლოგიკა"
+
+msgid "Something went wrong"
+msgstr "რაღაც შეცდომა მოხდა"
+
+msgid "Something went wrong."
+msgstr "რაღაც შეცდომა მოხდა."
+
+msgid "Spotting phishing attempts, fake links, and social scams"
+msgstr "ფიშინგის მცდელობების, ყალბი ბმულებისა და სოციალური თაღლითობების ამოცნობა"
+
+msgid "Start for free"
+msgstr "დაიწყე უფასოდ"
 
 msgid "Start learning"
 msgstr "დაიწყე სწავლა"
 
+msgid ""
+"Stay current with thoughtful reporting, useful explainers, and balanced "
+"market context."
+msgstr ""
+"იყავი განახლებული გააზრებული მიმოხილვებით, სასარგებლო ახსნებითა და ბაზრის"
+" დაბალანსებული კონტექსტით."
+
+msgid "Structured content reviewed for clarity and accuracy."
+msgstr "სტრუქტურირებული მასალა, გადამოწმებული სიცხადისა და სიზუსტისთვის."
+
+msgid "Structured learning"
+msgstr "სტრუქტურირებული სწავლა"
+
+msgid "Subscription"
+msgstr "გამოწერა"
+
+msgid "Subscription plans"
+msgstr "გამოწერის გეგმები"
+
+msgid "Subscription support"
+msgstr "გამოწერის მხარდაჭერა"
+
+msgid "Subscriptions"
+msgstr "გამოწერები"
+
+msgid "Support"
+msgstr "მხარდაჭერა"
+
+msgid "Support options"
+msgstr "მხარდაჭერის ვარიანტები"
+
+msgid "Switch between light and dark appearance"
+msgstr "გადართე ღია და მუქ იერსახეს შორის"
+
+msgid "Switched to Dark mode."
+msgstr "გადაირთო მუქ რეჟიმზე."
+
+msgid "Switched to Light mode."
+msgstr "გადაირთო ღია რეჟიმზე."
+
+msgid "Teal Surge"
+msgstr "ფირუზისფერი ტალღა"
+
+msgid "Technical assistance"
+msgstr "ტექნიკური დახმარება"
+
+msgid "The page or lesson you are looking for does not exist or has been moved."
+msgstr "გვერდი ან გაკვეთილი, რომელსაც ეძებ, არ არსებობს ან გადატანილია."
+
+msgid ""
+"Today, Ethereum serves as a foundational settlement layer for "
+"decentralized applications, digital assets, and layer-2 scaling networks."
+msgstr ""
+"დღეს Ethereum წარმოადგენს საბაზისო ანგარიშსწორების ფენას დეცენტრალიზებული"
+" აპლიკაციებისთვის, ციფრული აქტივებისთვისა და layer-2 მასშტაბირების "
+"ქსელებისთვის."
+
+msgid "Toggle menu"
+msgstr "მენიუს გადართვა"
+
+msgid "Toggle password visibility"
+msgstr "პაროლის ხილვადობის გადართვა"
+
+msgid "Toggle theme"
+msgstr "თემის გადართვა"
+
+msgid ""
+"Track your learning, revisit saved insights, and manage your CryptoLearn "
+"plan."
+msgstr ""
+"აკონტროლე სწავლის პროგრესი, დაუბრუნდი შენახულ მასალებს და მართე "
+"CryptoLearn-ის გეგმა."
+
+msgid "Track your progress"
+msgstr "აკონტროლე შენი პროგრესი"
+
+msgid "Troubleshoot courses, video, and platform access."
+msgstr "კურსების, ვიდეოსა და პლატფორმაზე წვდომის პრობლემების მოგვარება."
+
+msgid "Try again"
+msgstr "სცადე თავიდან"
+
+msgid "Two-factor authentication"
+msgstr "ორფაქტორიანი ავთენტიფიკაცია"
+
+msgid "Two-factor authentication disabled."
+msgstr "ორფაქტორიანი ავთენტიფიკაცია გაითიშა."
+
+msgid "Two-factor authentication enabled."
+msgstr "ორფაქტორიანი ავთენტიფიკაცია ჩაირთო."
+
 msgid "Understand Crypto."
-msgstr "ისწავლე კრიპტო"
+msgstr "გაიგე კრიპტოს არსი."
+
+msgid "Understand digital currencies, how they work, and why they matter."
+msgstr "გაიგე ციფრული ვალუტები, როგორ მუშაობენ და რატომ არიან მნიშვნელოვანი."
+
+msgid "Understand lending, swapping, and liquidity through real-world analogies."
+msgstr "გაიგე დაკრედიტება, გაცვლა და ლიკვიდურობა რეალური ანალოგიებით."
+
+msgid "Understand ownership, identity, dApps, and the decentralized web."
+msgstr "გაიგე საკუთრება, იდენტობა, dApp-ები და დეცენტრალიზებული ვები."
+
+msgid ""
+"Understanding the fundamentals—how public ledgers record transactions, "
+"why cryptographic keys secure ownership, and what differentiates major "
+"networks—helps learners separate lasting utility from short-term market "
+"noise."
+msgstr ""
+"საფუძვლების გაგება — როგორ აფიქსირებენ საჯარო რეესტრები ტრანზაქციებს, "
+"რატომ იცავს საკუთრებას კრიპტოგრაფიული გასაღებები და რა განასხვავებს "
+"ძირითად ქსელებს — შემსწავლელებს ეხმარება მდგრადი სარგებელი მოკლევადიანი "
+"ბაზრის ხმაურისგან გაარჩიონ."
+
+msgid "Unexpected error"
+msgstr "მოულოდნელი შეცდომა"
+
+msgid ""
+"Unlike traditional currencies whose supply can expand through policy "
+"decisions, Bitcoin enforces a predictable issuance schedule capped at 21 "
+"million coins."
+msgstr ""
+"ტრადიციული ვალუტებისგან განსხვავებით, რომელთა მიწოდებაც პოლიტიკური "
+"გადაწყვეტილებებით შეიძლება გაიზარდოს, ბიტკოინი იცავს პროგნოზირებად "
+"გამოშვების განრიგს 21 მილიონი მონეტის ლიმიტით."
+
+msgid "Unlock the complete learning experience."
+msgstr "გახსენი სრული სასწავლო გამოცდილება."
+
+msgid "Update password"
+msgstr "პაროლის განახლება"
+
+msgid "Update your photo and personal details."
+msgstr "განაახლე ფოტო და პირადი მონაცემები."
+
+msgid "Upgrade to Premium"
+msgstr "გადადი Premium-ზე"
+
+msgid "View all courses"
+msgstr "ყველა კურსის ნახვა"
+
+msgid "Visit news"
+msgstr "სიახლეებზე გადასვლა"
+
+msgid "Visit news hub"
+msgstr "სიახლეების ჰაბზე გადასვლა"
+
+msgid "WHY CHOOSE US"
+msgstr "რატომ უნდა აგვირჩიო"
+
+msgid "Wallet-based identity and decentralized applications"
+msgstr "საფულეზე დაფუძნებული იდენტობა და დეცენტრალიზებული აპლიკაციები"
+
+msgid ""
+"We break down barriers with free foundational courses, inclusive "
+"language, and learning experiences built around real people."
+msgstr ""
+"ვამცირებთ ბარიერებს უფასო საბაზისო კურსებით, მარტივი ენითა და რეალურ "
+"ადამიანებზე მორგებული სასწავლო გამოცდილებით."
+
+msgid ""
+"We envision a world where anyone can confidently understand and engage "
+"with open, digital financial systems."
+msgstr ""
+"წარმოგვიდგენია სამყარო, სადაც ნებისმიერ ადამიანს შეუძლია თავდაჯერებულად "
+"გაიგოს და ჩაერთოს ღია, ციფრულ ფინანსურ სისტემებში."
+
+msgid ""
+"We hit a snag while loading this section. You can try again or return to "
+"the home page."
+msgstr ""
+"ამ განყოფილების ჩატვირთვისას შეფერხება წარმოიშვა. შეგიძლია სცადო თავიდან "
+"ან დაბრუნდე მთავარ გვერდზე."
+
+msgid ""
+"We make the ideas shaping digital finance clear, practical, and "
+"accessible to everyone."
+msgstr ""
+"ციფრული ფინანსების ფორმირების იდეებს ყველასთვის გასაგებს, პრაქტიკულსა და "
+"ხელმისაწვდომს ვხდით."
+
+msgid ""
+"Web3 introduces portable cryptographic wallets and verifiable digital "
+"assets so users and creators can carry their identity and creations "
+"across applications."
+msgstr ""
+"Web3 წარმოგვიდგენს პორტატულ კრიპტოგრაფიულ საფულეებსა და გადამოწმებად "
+"ციფრულ აქტივებს, რათა მომხმარებლებმა და შემქმნელებმა თავიანთი იდენტობა და"
+" ნამუშევრები აპლიკაციებს შორის გადაიტანონ."
+
+msgid "Webinars & downloads"
+msgstr "ვებინარები და ჩამოტვირთვები"
+
+msgid "Welcome back"
+msgstr "კეთილი იყოს შენი დაბრუნება"
+
+msgid "What Digital Ownership Means for Web3"
+msgstr "რას ნიშნავს ციფრული საკუთრება Web3-ში"
+
+msgid ""
+"What cryptocurrency means, why it exists, and how to approach this "
+"evolving space with confidence and curiosity."
+msgstr ""
+"რას ნიშნავს კრიპტოვალუტა, რატომ არსებობს და როგორ მივუდგეთ ამ მზარდ "
+"სივრცეს თავდაჯერებულობითა და ცნობისმოყვარეობით."
+
+msgid "What makes digital currency different from traditional money"
+msgstr "რით განსხვავდება ციფრული ვალუტა ტრადიციული ფულისგან"
+
+msgid "What you will cover"
+msgstr "რას გაივლით"
+
+msgid ""
+"Without a central administrator, thousands of independent computers still"
+" need a reliable way to agree on which transactions are valid."
+msgstr ""
+"ცენტრალური ადმინისტრატორის გარეშე ათასობით დამოუკიდებელ კომპიუტერს მაინც "
+"სჭირდება საიმედო გზა, რომ შეთანხმდეს, რომელი ტრანზაქციებია ვალიდური."
+
+msgid "YOUR ACCOUNT"
+msgstr "შენი ანგარიში"
+
+msgid ""
+"Yes. Core introductory courses and lessons are available at no cost so "
+"you can start learning right away."
+msgstr ""
+"დიახ. ძირითადი შესავალი კურსები და გაკვეთილები უფასოა, რათა სწავლა "
+"მაშინვე შეძლო."
+
+msgid ""
+"Yes. Our foundational courses assume no prior knowledge and explain each "
+"concept in plain language."
+msgstr ""
+"დიახ. ჩვენი საბაზისო კურსები წინასწარ ცოდნას არ მოითხოვს და თითოეულ "
+"ცნებას მარტივ ენაზე ხსნის."
+
+msgid ""
+"Yes. You can manage or cancel your subscription anytime from your account"
+" subscription settings before your next billing cycle."
+msgstr ""
+"დიახ. შეგიძლია მართო ან გააუქმო გამოწერა ნებისმიერ დროს ანგარიშის "
+"გამოწერის პარამეტრებიდან მომდევნო საანგარიშსწორებო ციკლამდე."
+
+msgid "Your courses"
+msgstr "შენი კურსები"
+
+msgid "Your current plan:"
+msgstr "შენი მიმდინარე გეგმა:"
+
+msgid "Your learning journey starts here"
+msgstr "შენი სასწავლო გზა აქ იწყება"
+
+msgid "Your name"
+msgstr "შენი სახელი"
 
 msgid "Your progress"
 msgstr "შენი პროგრესი"
 
+msgid "Your saved activity and current plan."
+msgstr "შენი შენახული აქტივობა და მიმდინარე გეგმა."
+
 msgid "active learners worldwide"
-msgstr "აქტიული მონაწილეები სამყაროს გარშემო"
+msgstr "აქტიური შემსწავლელი მსოფლიოში"
 
-msgid "courses"
-msgstr "კურსები"
+msgid "forever"
+msgstr "სამუდამოდ"
 
-msgid "english"
-msgstr "ინგლისური"
+#~ msgid "insights"
+#~ msgstr "სტატიები"
 
-msgid "georgian"
-msgstr "ქართული"
-
-msgid "insights"
-msgstr "სტატიები"
-
-msgid "login"
-msgstr "შესვლა"
-
-msgid "logout"
-msgstr "გასვლა"
-
-msgid "pricing"
-msgstr "ფასები"
-
-msgid "signup"
-msgstr "რეგისტრაცია"
+#~ msgid "pricing"
+#~ msgstr "ფასები"
 
