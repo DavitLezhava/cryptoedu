@@ -65,6 +65,29 @@ def send_two_factor_code(user: User) -> None:
     )
     mail.send(msg)
 
+def send_enable_two_factor_code(user: User) -> None:
+    code = f"{secrets.randbelow(1_000_000):06d}"
+    expires_at = (datetime.now(timezone.utc) + timedelta(minutes=10)).timestamp()
+
+    session["pending_enable_2fa"] = {
+        "user_id": user.id,
+        "code_hash": generate_password_hash(code),
+        "expires_at": expires_at,
+        "attempts": 0,
+    }
+
+    sender = current_app.config.get("MAIL_DEFAULT_SENDER") or current_app.config.get("MAIL_USERNAME")
+    msg = Message(
+        subject="Confirm enabling 2-step verification on CryptoLearn",
+        sender=sender,
+        recipients=[user.email],
+        body=(
+            f"Hi {user.name},\n\n"
+            f"Your 6-digit code to enable 2-step verification is: {code}\n\n"
+            f"This code expires in 10 minutes. If you did not request this, you can safely ignore this email.\n"
+        ),
+    )
+    mail.send(msg)
 
 @auth_bp.route("/signup", methods=["POST"])
 def signup():
@@ -165,25 +188,141 @@ def toggle_two_factor():
     payload = request.get_json(silent=True) or {}
     desired = payload.get("enabled")
 
-    if desired is None:
-        next_state = not user.two_factor_enabled
-    else:
-        next_state = bool(desired)
+    next_state = (not user.two_factor_enabled) if desired is None else bool(desired)
 
-    if next_state and not user.is_verified:
+    if next_state:
+        if not user.is_verified:
+            return jsonify({
+                "error": "Please verify your email address before enabling 2-step verification."
+            }), 400
+
+        if user.two_factor_enabled:
+            return jsonify({
+                "message": "Two-factor authentication is already enabled.",
+                "user": user.to_dict(),
+            }), 200
+
+        try:
+            send_enable_two_factor_code(user)
+        except Exception as exc:
+            current_app.logger.exception("Failed to send 2FA setup code: %s", exc)
+            return jsonify({"error": "Could not send confirmation code."}), 500
+
         return jsonify({
-            "error": "Please verify your email address before enabling 2-step verification."
-        }), 400
+            "requires_confirmation": True,
+            "message": f"We sent a 6-digit confirmation code to {user.email}.",
+        }), 200
 
-    user.two_factor_enabled = next_state
+    # Turning OFF 2FA: require email confirmation code
+    session.pop("pending_enable_2fa", None)
+    code = f"{secrets.randbelow(1_000_000):06d}"
+    expires_at = (datetime.now(timezone.utc) + timedelta(minutes=10)).timestamp()
+
+    session["pending_disable_2fa"] = {
+        "user_id": user.id,
+        "code_hash": generate_password_hash(code),
+        "expires_at": expires_at,
+        "attempts": 0,
+    }
+
+    sender = current_app.config.get("MAIL_DEFAULT_SENDER") or current_app.config.get("MAIL_USERNAME")
+    msg = Message(
+        subject="Confirm disabling 2-step verification on CryptoLearn",
+        sender=sender,
+        recipients=[user.email],
+        body=(
+            f"Hi {user.name},\n\n"
+            f"Your 6-digit code to disable 2-step verification is: {code}\n\n"
+            f"This code expires in 10 minutes. If you did not request this, keep 2-step verification enabled.\n"
+        ),
+    )
+    try:
+        mail.send(msg)
+    except Exception as exc:
+        current_app.logger.exception("Failed to send 2FA disable code: %s", exc)
+        return jsonify({"error": "Could not send confirmation code."}), 500
+
+    return jsonify({
+        "requires_disable_confirmation": True,
+        "message": f"We sent a 6-digit confirmation code to {user.email}.",
+    }), 200
+
+@auth_bp.route("/2fa/confirm-disable", methods=["POST"])
+@login_required
+def confirm_disable_two_factor():
+    user = cast(User, current_user)
+    pending = session.get("pending_disable_2fa")
+
+    if not pending or pending.get("user_id") != user.id:
+        return jsonify({"error": "No pending 2FA disable request found. Toggle 2FA again to get a code."}), 400
+
+    payload = request.get_json(silent=True) or {}
+    code = str(payload.get("code") or "").strip()
+
+    if len(code) != 6 or not code.isdigit():
+        return jsonify({"error": "Enter the 6-digit confirmation code sent to your email."}), 400
+
+    now_ts = datetime.now(timezone.utc).timestamp()
+    if now_ts > pending.get("expires_at", 0):
+        session.pop("pending_disable_2fa", None)
+        return jsonify({"error": "Confirmation code expired. Toggle 2FA again to request a new one."}), 400
+
+    attempts = pending.get("attempts", 0) + 1
+    if attempts > 5:
+        session.pop("pending_disable_2fa", None)
+        return jsonify({"error": "Too many invalid attempts. Toggle 2FA again to request a new code."}), 429
+
+    if not check_password_hash(pending["code_hash"], code):
+        pending["attempts"] = attempts
+        session["pending_disable_2fa"] = pending
+        return jsonify({"error": "Invalid confirmation code."}), 401
+
+    session.pop("pending_disable_2fa", None)
+    user.two_factor_enabled = False
     db.session.commit()
 
     return jsonify({
-        "message": (
-            "Two-factor authentication enabled."
-            if user.two_factor_enabled
-            else "Two-factor authentication disabled."
-        ),
+        "message": "Two-factor authentication disabled.",
+        "user": user.to_dict(),
+    }), 200
+
+
+@auth_bp.route("/2fa/confirm-enable", methods=["POST"])
+@login_required
+def confirm_enable_two_factor():
+    user = cast(User, current_user)
+    pending = session.get("pending_enable_2fa")
+
+    if not pending or pending.get("user_id") != user.id:
+        return jsonify({"error": "No pending 2FA setup found. Toggle 2FA again to get a code."}), 400
+
+    payload = request.get_json(silent=True) or {}
+    code = str(payload.get("code") or "").strip()
+
+    if len(code) != 6 or not code.isdigit():
+        return jsonify({"error": "Enter the 6-digit confirmation code sent to your email."}), 400
+
+    now_ts = datetime.now(timezone.utc).timestamp()
+    if now_ts > pending.get("expires_at", 0):
+        session.pop("pending_enable_2fa", None)
+        return jsonify({"error": "Confirmation code expired. Toggle 2FA again to request a new one."}), 400
+
+    attempts = pending.get("attempts", 0) + 1
+    if attempts > 5:
+        session.pop("pending_enable_2fa", None)
+        return jsonify({"error": "Too many invalid attempts. Toggle 2FA again to request a new code."}), 429
+
+    if not check_password_hash(pending["code_hash"], code):
+        pending["attempts"] = attempts
+        session["pending_enable_2fa"] = pending
+        return jsonify({"error": "Invalid confirmation code."}), 401
+
+    session.pop("pending_enable_2fa", None)
+    user.two_factor_enabled = True
+    db.session.commit()
+
+    return jsonify({
+        "message": "Two-factor authentication enabled.",
         "user": user.to_dict(),
     }), 200
 

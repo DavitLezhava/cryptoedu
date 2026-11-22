@@ -11,6 +11,7 @@ export interface AuthUser {
 export interface AuthResponse {
   message?: string;
   requires_2fa?: boolean;
+  requires_confirmation?: boolean;
   email?: string;
   user?: AuthUser;
 }
@@ -78,6 +79,40 @@ export async function toggleTwoFactor(
   const data = await res.json();
   if (!res.ok) {
     throw new Error(data.error || "Could not update two-factor authentication.");
+  }
+  return data;
+}
+
+export async function confirmEnableTwoFactor(
+  code: string
+): Promise<AuthResponse> {
+  const res = await fetch(`${API_URL}/api/auth/2fa/confirm-enable`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    credentials: "include",
+    body: JSON.stringify({ code }),
+  });
+
+  const data = await res.json();
+  if (!res.ok) {
+    throw new Error(data.error || "Invalid confirmation code.");
+  }
+  return data;
+}
+
+export async function confirmDisableTwoFactor(
+  code: string
+): Promise<AuthResponse> {
+  const res = await fetch(`${API_URL}/api/auth/2fa/confirm-disable`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    credentials: "include",
+    body: JSON.stringify({ code }),
+  });
+
+  const data = await res.json();
+  if (!res.ok) {
+    throw new Error(data.error || "Invalid confirmation code.");
   }
   return data;
 }

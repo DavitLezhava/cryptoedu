@@ -18,10 +18,12 @@ import {
 } from "lucide-react";
 import {
   AuthUser,
+  confirmEnableTwoFactor,
   getCurrentUser,
   logoutUser,
   sendVerificationEmail,
   toggleTwoFactor,
+  confirmDisableTwoFactor,
 } from "@/lib/auth";
 import { LocaleCode, usePreferences } from "@/lib/preferences";
 import Navbar from "../../components/Navbar";
@@ -73,6 +75,11 @@ export default function SettingsPage() {
   const [savedNotice, setSavedNotice] = useState<string | null>(null);
   const [sendingVerification, setSendingVerification] = useState(false);
   const [togglingTwoFactor, setTogglingTwoFactor] = useState(false);
+  const [twoFactorModalOpen, setTwoFactorModalOpen] = useState(false);
+  const [twoFactorAction, setTwoFactorAction] = useState<"enable" | "disable">("enable");
+  const [twoFactorSetupCode, setTwoFactorSetupCode] = useState("");
+  const [twoFactorSetupError, setTwoFactorSetupError] = useState<string | null>(null);
+  const [confirmingTwoFactor, setConfirmingTwoFactor] = useState(false);
   const [photoModalOpen, setPhotoModalOpen] = useState(false);
   const [passwordModalOpen, setPasswordModalOpen] = useState(false);
 
@@ -201,13 +208,24 @@ export default function SettingsPage() {
     setTimeout(() => setSavedNotice(null), 3000);
   }
 
-  async function handleToggleTwoFactor() {
+ async function handleToggleTwoFactor() {
     if (togglingTwoFactor) return;
     const next = !twoFactorEnabled;
     setTogglingTwoFactor(true);
 
     try {
       const res = await toggleTwoFactor(next);
+      if (res.requires_confirmation || res.requires_disable_confirmation) {
+        setTwoFactorAction(res.requires_disable_confirmation ? "disable" : "enable");
+        setTwoFactorSetupCode("");
+        setTwoFactorSetupError(null);
+        setTwoFactorModalOpen(true);
+        setSavedNotice(
+          res.message || t("We sent a 6-digit confirmation code to your email.")
+        );
+        return;
+      }
+
       if (res.user) {
         setUser(res.user);
         setTwoFactorEnabled(Boolean(res.user.two_factor_enabled));
@@ -229,6 +247,42 @@ export default function SettingsPage() {
     } finally {
       setTogglingTwoFactor(false);
       setTimeout(() => setSavedNotice(null), 4000);
+    }
+  }
+
+  async function handleConfirmEnableTwoFactor(e: React.FormEvent) {
+    e.preventDefault();
+    if (confirmingTwoFactor) return;
+    setTwoFactorSetupError(null);
+    setConfirmingTwoFactor(true);
+
+    try {
+      const isDisabling = twoFactorAction === "disable";
+      const res = isDisabling
+        ? await confirmDisableTwoFactor(twoFactorSetupCode)
+        : await confirmEnableTwoFactor(twoFactorSetupCode);
+
+      if (res.user) {
+        setUser(res.user);
+        setTwoFactorEnabled(Boolean(res.user.two_factor_enabled));
+      } else {
+        setTwoFactorEnabled(!isDisabling);
+      }
+      setTwoFactorModalOpen(false);
+      setTwoFactorSetupCode("");
+      setSavedNotice(
+        res.message ||
+          (isDisabling
+            ? t("Two-factor authentication disabled.")
+            : t("Two-factor authentication enabled."))
+      );
+      setTimeout(() => setSavedNotice(null), 4000);
+    } catch (err) {
+      setTwoFactorSetupError(
+        err instanceof Error ? err.message : t("Invalid confirmation code.")
+      );
+    } finally {
+      setConfirmingTwoFactor(false);
     }
   }
 
@@ -917,6 +971,94 @@ export default function SettingsPage() {
                   className="px-4 py-2.5 rounded-xl bg-[#7C3AED] hover:bg-[#6D28D9] text-xs font-semibold text-white cursor-pointer"
                 >
                   {t("Update password")}
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      )}
+
+      {/* Confirm Enable 2FA Modal */}
+      {twoFactorModalOpen && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          className="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4"
+          onClick={() => setTwoFactorModalOpen(false)}
+        >
+          <div
+            className="w-full max-w-md rounded-2xl bg-white dark:bg-[#12162E] border border-slate-200 dark:border-indigo-500/25 p-6 shadow-2xl space-y-5"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between">
+              <h3 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                {t("Confirm 2-step verification")}
+              </h3>
+              <button
+                type="button"
+                onClick={() => setTwoFactorModalOpen(false)}
+                className="text-slate-400 hover:text-slate-600 dark:hover:text-white cursor-pointer"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+              {t("Enter the 6-digit code sent to")}{" "}
+              <span className="font-semibold text-slate-900 dark:text-white">
+                {user?.email || email}
+              </span>{" "}
+              {twoFactorAction === "disable"
+                ? t("to finish turning off 2-step verification.")
+                : t("to finish turning on 2-step verification.")}
+            </p>
+
+            <form onSubmit={handleConfirmEnableTwoFactor} className="space-y-4">
+              {twoFactorSetupError && (
+                <p className="text-xs font-semibold text-rose-600 dark:text-rose-400">
+                  {twoFactorSetupError}
+                </p>
+              )}
+
+              <div className="space-y-1.5">
+                <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300">
+                  {t("6-digit confirmation code")}
+                </label>
+                <input
+                  type="text"
+                  inputMode="numeric"
+                  pattern="\d{6}"
+                  maxLength={6}
+                  required
+                  value={twoFactorSetupCode}
+                  onChange={(e) =>
+                    setTwoFactorSetupCode(
+                      e.target.value.replace(/\D/g, "").slice(0, 6)
+                    )
+                  }
+                  placeholder="123456"
+                  className="w-full rounded-xl bg-slate-50 dark:bg-[#0D1022] border border-slate-200 dark:border-indigo-500/15 px-4 py-3 text-center text-lg font-bold tracking-[0.35em] text-slate-900 dark:text-white focus:outline-none focus:border-[#7C3AED]"
+                />
+              </div>
+
+              <div className="flex justify-end gap-2 pt-2">
+                <button
+                  type="button"
+                  onClick={() => setTwoFactorModalOpen(false)}
+                  className="px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5 cursor-pointer"
+                >
+                  {t("Cancel")}
+                </button>
+                <button
+                  type="submit"
+                  disabled={confirmingTwoFactor || twoFactorSetupCode.length !== 6}
+                  className="px-4 py-2.5 rounded-xl bg-[#7C3AED] hover:bg-[#6D28D9] disabled:opacity-60 text-xs font-semibold text-white cursor-pointer"
+                >
+                  {confirmingTwoFactor
+                    ? t("Confirming...")
+                    : twoFactorAction === "disable"
+                      ? t("Disable 2FA")
+                      : t("Enable 2FA")}
                 </button>
               </div>
             </form>
