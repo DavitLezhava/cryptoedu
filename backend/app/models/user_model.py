@@ -13,6 +13,7 @@ class User(db.Model, BaseModel, UserMixin):
     number = db.Column(db.String(20), nullable=True, unique=True)
     password = db.Column(db.String(255), nullable=False)
     is_verified = db.Column(db.Boolean, nullable=False, default=False)
+    two_factor_enabled = db.Column(db.Boolean, nullable=False, default=False)
 
     def set_password(self, raw_password: str) -> None:
         self.password = generate_password_hash(raw_password)
@@ -28,4 +29,5 @@ class User(db.Model, BaseModel, UserMixin):
             "email": self.email,
             "number": self.number,
             "is_verified": self.is_verified,
+            "two_factor_enabled": self.two_factor_enabled
         }

@@ -2,15 +2,15 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
-import { Globe, ChevronDown, Moon, Sun, Menu, X, LogOut } from "lucide-react";
-import { AuthUser, getCurrentUser, logoutUser } from "@/lib/auth";
+import { usePathname } from "next/navigation";
+import { Globe, ChevronDown, Moon, Sun, Menu, X } from "lucide-react";
+import { AuthUser, getCurrentUser } from "@/lib/auth";
 import { LocaleCode, usePreferences } from "@/lib/preferences";
 
-interface NavItem {
-  label: string;
-  href: string;
-  matchPaths?: string[];
+interface NavItem { // creates custom type
+  label: string; // the text displayed to the user 
+  href: string; // the url/path link navigates to
+  matchPaths?: string[]; // means the propery is optional
 }
 
 function getInitials(name?: string): string {
@@ -23,8 +23,12 @@ function getInitials(name?: string): string {
 
 export default function Navbar() {
   const pathname = usePathname();
-  const router = useRouter();
   const { theme, toggleTheme, locale, setLocale, t } = usePreferences();
+
+  // Georgian labels are longer, so switch to the hamburger menu earlier (xl instead of lg)
+  const isKa = locale === "ka";
+  const desktopNavClass = isKa ? "hidden xl:flex" : "hidden lg:flex";
+  const mobileOnlyClass = isKa ? "xl:hidden" : "lg:hidden";
 
   const [langOpen, setLangOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -35,11 +39,7 @@ export default function Navbar() {
     { label: t("Home"), href: "/", matchPaths: ["/"] },
     { label: t("Courses"), href: "/courses", matchPaths: ["/courses"] },
     { label: t("News"), href: "/news", matchPaths: ["/news"] },
-    {
-      label: t("Subscriptions"),
-      href: "/subscriptions",
-      matchPaths: ["/subscriptions"],
-    },
+    { label: t("Subscriptions"), href: "/subscriptions", matchPaths: ["/subscriptions"] },
     { label: t("About"), href: "/about", matchPaths: ["/about"] },
     { label: t("Support"), href: "/support", matchPaths: ["/support"] },
   ];
@@ -73,14 +73,6 @@ export default function Navbar() {
     return Boolean(item.matchPaths?.some((p) => pathname.startsWith(p)));
   }
 
-  async function handleLogout() {
-    await logoutUser();
-    setUser(null);
-    setMenuOpen(false);
-    setLangOpen(false);
-    router.refresh();
-  }
-
   function handleSelectLanguage(nextLocale: LocaleCode) {
     setLocale(nextLocale);
     setLangOpen(false);
@@ -106,7 +98,7 @@ export default function Navbar() {
         {/* Desktop Inline Navigation Links */}
         <nav
           aria-label="Primary navigation"
-          className="hidden lg:flex items-center gap-1 xl:gap-2"
+          className={`${desktopNavClass} items-center gap-1 2xl:gap-2`}
         >
           {navItems.map((item) => {
             const active = isNavActive(item);
@@ -114,7 +106,7 @@ export default function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`px-3.5 py-2 rounded-xl text-sm font-medium transition-all ${
+                className={`whitespace-nowrap px-3 xl:px-3.5 py-2 rounded-xl text-sm font-medium transition-all ${
                   active
                     ? "bg-indigo-50 dark:bg-[#1B1838] text-[#7C3AED] dark:text-[#A78BFA] font-semibold"
                     : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100/70 dark:hover:bg-white/5"
@@ -133,7 +125,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setLangOpen((prev) => !prev)}
-              className="flex items-center gap-1.5 px-2 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 hover:text-slate-950 dark:hover:text-white hover:bg-slate-100/70 dark:hover:bg-white/5 transition-colors cursor-pointer"
+              className="flex items-center gap-1.5 px-2 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap text-slate-700 dark:text-slate-200 hover:text-slate-950 dark:hover:text-white hover:bg-slate-100/70 dark:hover:bg-white/5 transition-colors cursor-pointer"
             >
               <Globe className="w-4 h-4 text-slate-500 dark:text-slate-300" />
               <span>{locale === "en" ? t("English") : t("Georgian")}</span>
@@ -202,18 +194,9 @@ export default function Navbar() {
                   {initials}
                 </span>
                 <span className="hidden sm:inline-block text-sm font-bold tracking-tight">
-                  {t("My learning")}
+                  {t("Profile")}
                 </span>
               </Link>
-
-              <button
-                type="button"
-                onClick={handleLogout}
-                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-white/5 text-xs font-semibold transition-colors cursor-pointer"
-              >
-                <LogOut className="w-3.5 h-3.5" />
-                <span className="hidden md:inline">{t("Log out")}</span>
-              </button>
             </div>
           ) : (
             !checkingAuth && (
@@ -239,7 +222,7 @@ export default function Navbar() {
             type="button"
             onClick={() => setMenuOpen((prev) => !prev)}
             aria-label={t("Toggle menu")}
-            className="lg:hidden w-9 h-9 rounded-lg flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/5 transition-colors cursor-pointer"
+            className={`${mobileOnlyClass} w-9 h-9 rounded-lg flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/5 transition-colors cursor-pointer`}
           >
             {menuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -248,7 +231,9 @@ export default function Navbar() {
 
       {/* Responsive Dropdown Navigation Drawer */}
       {menuOpen && (
-        <div className="lg:hidden bg-white dark:bg-[#0B0D1E] border-b border-slate-200 dark:border-indigo-500/15 px-4 sm:px-6 py-4 shadow-2xl">
+        <div
+          className={`${mobileOnlyClass} bg-white dark:bg-[#0B0D1E] border-b border-slate-200 dark:border-indigo-500/15 px-4 sm:px-6 py-4 shadow-2xl`}
+        >
           <nav
             aria-label="Mobile navigation"
             className="flex flex-col items-center space-y-1.5"
@@ -310,19 +295,6 @@ export default function Navbar() {
             >
               ქართული
             </button>
-
-            {user && (
-              <button
-                type="button"
-                onClick={handleLogout}
-                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/30 cursor-pointer"
-              >
-                <LogOut className="w-3.5 h-3.5" />
-                <span>
-                  {t("Log out")} ({user.name})
-                </span>
-              </button>
-            )}
           </div>
         </div>
       )}

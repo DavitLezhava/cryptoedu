@@ -57,7 +57,7 @@ export default function ProfilePage() {
     };
   }, []);
 
-  const displayName = user?.name?.trim() || "Alex";
+  const displayName = user?.name?.trim() || "";
   const planName = "Free";
   const averageCompletion =
     enrolledCourses.length === 0

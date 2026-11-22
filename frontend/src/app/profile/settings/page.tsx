@@ -1,8 +1,8 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import {
   User,
   GraduationCap,
@@ -16,7 +16,13 @@ import {
   Check,
   X,
 } from "lucide-react";
-import { AuthUser, getCurrentUser, logoutUser } from "@/lib/auth";
+import {
+  AuthUser,
+  getCurrentUser,
+  logoutUser,
+  sendVerificationEmail,
+  toggleTwoFactor,
+} from "@/lib/auth";
 import { LocaleCode, usePreferences } from "@/lib/preferences";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
@@ -30,6 +36,23 @@ function getInitials(fullName: string): string {
   return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
 }
 
+function VerifiedParamWatcher({
+  onVerifiedParam,
+}: {
+  onVerifiedParam: (status: string) => void;
+}) {
+  const searchParams = useSearchParams();
+  const status = searchParams.get("verified");
+
+  useEffect(() => {
+    if (status) {
+      onVerifiedParam(status);
+    }
+  }, [status, onVerifiedParam]);
+
+  return null;
+}
+
 export default function SettingsPage() {
   const router = useRouter();
   const { theme, toggleTheme, locale, setLocale, t } = usePreferences();
@@ -37,9 +60,9 @@ export default function SettingsPage() {
   const [user, setUser] = useState<AuthUser | null>(null);
   const [activeNav, setActiveNav] = useState<SettingsSectionId>("profile");
 
-  const [firstName, setFirstName] = useState("Alex");
-  const [lastName, setLastName] = useState("Learner");
-  const [email, setEmail] = useState("alex@cryptolearn.com");
+  const [firstName, setFirstName] = useState("");
+  const [lastName, setLastName] = useState("");
+  const [email, setEmail] = useState("");
   const [avatarGradient, setAvatarGradient] = useState(
     "from-[#2596FF] via-[#5B68FF] to-[#8B5CF6]"
   );
@@ -48,6 +71,8 @@ export default function SettingsPage() {
   const [twoFactorEnabled, setTwoFactorEnabled] = useState(false);
 
   const [savedNotice, setSavedNotice] = useState<string | null>(null);
+  const [sendingVerification, setSendingVerification] = useState(false);
+  const [togglingTwoFactor, setTogglingTwoFactor] = useState(false);
   const [photoModalOpen, setPhotoModalOpen] = useState(false);
   const [passwordModalOpen, setPasswordModalOpen] = useState(false);
 
@@ -56,15 +81,32 @@ export default function SettingsPage() {
   const [confirmPassword, setConfirmPassword] = useState("");
   const [passwordError, setPasswordError] = useState<string | null>(null);
 
+  const loadUser = React.useCallback(async () => {
+    const current = await getCurrentUser();
+    if (!current) return null;
+    setUser(current);
+    setTwoFactorEnabled(Boolean(current.two_factor_enabled));
+    if (current.name) {
+      const parts = current.name.trim().split(/\s+/);
+      setFirstName(parts[0] || "");
+      setLastName(parts.slice(1).join(" ") || "");
+    }
+    if (current.email) {
+      setEmail(current.email);
+    }
+    return current;
+  }, []);
+
   useEffect(() => {
     let active = true;
     getCurrentUser().then((current) => {
       if (!active || !current) return;
       setUser(current);
+      setTwoFactorEnabled(Boolean(current.two_factor_enabled));
       if (current.name) {
         const parts = current.name.trim().split(/\s+/);
-        setFirstName(parts[0] || "Alex");
-        setLastName(parts.slice(1).join(" ") || "Learner");
+        setFirstName(parts[0] || "");
+        setLastName(parts.slice(1).join(" ") || "");
       }
       if (current.email) {
         setEmail(current.email);
@@ -75,9 +117,24 @@ export default function SettingsPage() {
     };
   }, []);
 
-  const displayFullName =
-    `${firstName} ${lastName}`.trim() || user?.name || "Alex Learner";
-  const initials = getInitials(displayFullName);
+  const handleVerifiedParam = React.useCallback(
+    (status: string) => {
+      if (status === "success") {
+        loadUser();
+        setSavedNotice(t("Your email address is now verified!"));
+      } else if (status === "expired") {
+        setSavedNotice(
+          t("Verification link expired. Click 'Send verification email' to get a new one.")
+        );
+      } else if (status === "invalid") {
+        setSavedNotice(t("Invalid verification link."));
+      }
+    },
+    [loadUser, t]
+  );
+
+  const displayFullName = `${firstName} ${lastName}`.trim() || user?.name || "";
+  const initials = getInitials(displayFullName || email || "U");
 
   function scrollToSection(id: SettingsSectionId) {
     setActiveNav(id);
@@ -90,6 +147,26 @@ export default function SettingsPage() {
   function handleSavePersonalInfo() {
     setSavedNotice(t("Personal information saved."));
     setTimeout(() => setSavedNotice(null), 3500);
+  }
+
+  async function handleSendVerification() {
+    if (sendingVerification) return;
+    setSendingVerification(true);
+    try {
+      const res = await sendVerificationEmail(user?.email || email || undefined);
+      setSavedNotice(
+        res.message || t("Verification email sent. Please check your inbox.")
+      );
+    } catch (err) {
+      setSavedNotice(
+        err instanceof Error
+          ? err.message
+          : t("Could not send verification email.")
+      );
+    } finally {
+      setSendingVerification(false);
+      setTimeout(() => setSavedNotice(null), 4500);
+    }
   }
 
   function handleLanguageChange(e: React.ChangeEvent<HTMLSelectElement>) {
@@ -124,17 +201,35 @@ export default function SettingsPage() {
     setTimeout(() => setSavedNotice(null), 3000);
   }
 
-  function handleToggleTwoFactor() {
-    setTwoFactorEnabled((prev) => {
-      const next = !prev;
+  async function handleToggleTwoFactor() {
+    if (togglingTwoFactor) return;
+    const next = !twoFactorEnabled;
+    setTogglingTwoFactor(true);
+
+    try {
+      const res = await toggleTwoFactor(next);
+      if (res.user) {
+        setUser(res.user);
+        setTwoFactorEnabled(Boolean(res.user.two_factor_enabled));
+      } else {
+        setTwoFactorEnabled(next);
+      }
       setSavedNotice(
-        next
-          ? t("Two-factor authentication enabled.")
-          : t("Two-factor authentication disabled.")
+        res.message ||
+          (next
+            ? t("Two-factor authentication enabled.")
+            : t("Two-factor authentication disabled."))
       );
-      return next;
-    });
-    setTimeout(() => setSavedNotice(null), 3000);
+    } catch (err) {
+      setSavedNotice(
+        err instanceof Error
+          ? err.message
+          : t("Could not update two-factor authentication.")
+      );
+    } finally {
+      setTogglingTwoFactor(false);
+      setTimeout(() => setSavedNotice(null), 4000);
+    }
   }
 
   function handlePasswordSubmit(e: React.FormEvent) {
@@ -201,6 +296,10 @@ export default function SettingsPage() {
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-[#0B0D1E] text-slate-900 dark:text-white transition-colors duration-300">
+      <Suspense fallback={null}>
+        <VerifiedParamWatcher onVerifiedParam={handleVerifiedParam} />
+      </Suspense>
+
       <Navbar />
 
       {/* Hero Header with Subtle Grid + Purple Glow */}
@@ -395,6 +494,45 @@ export default function SettingsPage() {
                   className="w-full rounded-xl bg-slate-50 dark:bg-[#0D1022] border border-slate-200 dark:border-indigo-500/15 px-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-[#7C3AED] dark:focus:border-[#8B5CF6] transition-colors"
                 />
               </div>
+
+              {/* Email Verification Status & Button */}
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl border border-slate-200 dark:border-indigo-500/20 bg-slate-50/80 dark:bg-[#0D1023] px-4 py-3.5">
+                <div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-sm font-semibold text-slate-900 dark:text-white">
+                      {t("Email verification")}
+                    </span>
+                    {user?.is_verified ? (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+                        <Check className="w-3.5 h-3.5" />
+                        {t("Verified")}
+                      </span>
+                    ) : (
+                      <span className="inline-flex items-center rounded-full bg-amber-500/15 border border-amber-500/30 px-2.5 py-0.5 text-xs font-semibold text-amber-700 dark:text-amber-300">
+                        {t("Unverified")}
+                      </span>
+                    )}
+                  </div>
+                  <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+                    {user?.is_verified
+                      ? t("Your email address is verified.")
+                      : t("Verify your email address to secure your account.")}
+                  </p>
+                </div>
+
+                {!user?.is_verified && (
+                  <button
+                    type="button"
+                    onClick={handleSendVerification}
+                    disabled={sendingVerification}
+                    className="inline-flex items-center justify-center rounded-xl bg-[#7C3AED] hover:bg-[#6D28D9] disabled:opacity-60 px-4 py-2 text-xs font-semibold text-white transition-colors cursor-pointer shrink-0"
+                  >
+                    {sendingVerification
+                      ? t("Sending...")
+                      : t("Send verification email")}
+                  </button>
+                )}
+              </div>
             </section>
 
             {/* 2. Preferences */}
@@ -569,6 +707,7 @@ export default function SettingsPage() {
                   aria-checked={twoFactorEnabled}
                   aria-label={t("Two-factor authentication")}
                   onClick={handleToggleTwoFactor}
+                  disabled={togglingTwoFactor}
                   className={`relative inline-flex h-7 w-12 shrink-0 rounded-full transition-colors cursor-pointer ${
                     twoFactorEnabled
                       ? "bg-[#7C3AED]"
@@ -737,7 +876,7 @@ export default function SettingsPage() {
                   type="password"
                   value={currentPassword}
                   onChange={(e) => setCurrentPassword(e.target.value)}
-                  className="w-full rounded-xl bg-slate-50 dark:bg-[#0D1022] border border-slate-200 dark:border-indigo-500/15 px-3.5 py-2.5 text-sm text-slate-900 dark:text-white"
+                  className="w-full rounded-xl bg-slate-50 dark:bg-[#0D1022] border border-slate-200 dark:border-indigo-500/15 px-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-[#7C3AED]"
                 />
               </div>
 
@@ -749,7 +888,7 @@ export default function SettingsPage() {
                   type="password"
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
-                  className="w-full rounded-xl bg-slate-50 dark:bg-[#0D1022] border border-slate-200 dark:border-indigo-500/15 px-3.5 py-2.5 text-sm text-slate-900 dark:text-white"
+                  className="w-full rounded-xl bg-slate-50 dark:bg-[#0D1022] border border-slate-200 dark:border-indigo-500/15 px-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-[#7C3AED]"
                 />
               </div>
 
@@ -761,21 +900,21 @@ export default function SettingsPage() {
                   type="password"
                   value={confirmPassword}
                   onChange={(e) => setConfirmPassword(e.target.value)}
-                  className="w-full rounded-xl bg-slate-50 dark:bg-[#0D1022] border border-slate-200 dark:border-indigo-500/15 px-3.5 py-2.5 text-sm text-slate-900 dark:text-white"
+                  className="w-full rounded-xl bg-slate-50 dark:bg-[#0D1022] border border-slate-200 dark:border-indigo-500/15 px-4 py-3 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-[#7C3AED]"
                 />
               </div>
 
-              <div className="pt-2 flex justify-end gap-2.5">
+              <div className="flex justify-end gap-2 pt-2">
                 <button
                   type="button"
                   onClick={() => setPasswordModalOpen(false)}
-                  className="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5 cursor-pointer"
+                  className="px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5 cursor-pointer"
                 >
                   {t("Cancel")}
                 </button>
                 <button
                   type="submit"
-                  className="px-4 py-2 rounded-xl bg-[#7C3AED] hover:bg-[#6D28D9] text-white text-xs font-semibold cursor-pointer"
+                  className="px-4 py-2.5 rounded-xl bg-[#7C3AED] hover:bg-[#6D28D9] text-xs font-semibold text-white cursor-pointer"
                 >
                   {t("Update password")}
                 </button>
